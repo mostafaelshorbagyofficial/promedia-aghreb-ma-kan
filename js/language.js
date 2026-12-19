@@ -76,7 +76,7 @@ window.I18N = {
     // SECTION 02
     s02Kicker: "العرض التعريفي والأعمال",
     s02Title: "نماذج إنتاجية ومواد بروميديا",
-    s02Lead: "مواد بصرية وإنتاجية فعلية من أرشيف بروميديا، إلى جانب نماذج مختارة من مشروعات التطوير الوثائقي التي تعمل عليها الشركة.",
+    s02Lead: "مواد بصرية وإنتاجية فعلية من أرشيف بروميديا تستعرض قدرات التصوير الميداني والإنتاج البصري للشركة.",
     s02PlayOverlay: "تشغيل الفيديو التعريفي",
     s02VideoTitle: "العرض المرئي من أرشيف بروميديا",
     s02VideoMeta: "مادة فيديو فعلية متاحة ضمن أصول المشروع",
@@ -93,14 +93,6 @@ window.I18N = {
     s02Gal4Desc: "توثيق بصري للمعالم والأسواق العربية العريقة",
     s02Gal5Title: "إعادة بناء بصري تصوري",
     s02Gal5Desc: "مادة مرجعية تصورية لقوافل الصحراء — ليست صورة أرشيفية",
-    s02ProjectsTitle: "مشاريع تطوير وثائقي أخرى في ملف بروميديا",
-    s02Proj1Name: "وَرْدِيَّة",
-    s02Proj1Sub: "ليس كل من يصنع الحياة نراه — سلسلة وثائقية إنسانية (13 حلقة × 26 دقيقة)",
-    s02Proj1Note: "صورة مرجعية تصورية من ملف المشروع — وليست موقعًا أو شخصية معتمدة",
-    s02Proj2Name: "حِكَايَةٌ لَمْ تُرْوَ",
-    s02Proj2Sub: "سلسلة وثائقية اجتماعية وإنسانية تكشف الحكايات التي بقيت خارج الصورة (13 حلقة × 26 دقيقة)",
-    s02Proj3Name: "أَبْعَدُ مِنَ الْخَرِيطَة",
-    s02Proj3Sub: "سلسلة وثائقية جغرافية وثقافية تكتشف مجتمعات عربية من الداخل (13 حلقة × 26 دقيقة)",
 
     // SECTION 03
     s03Kicker: "مقدمة البرنامج",
@@ -427,7 +419,7 @@ window.I18N = {
     // SECTION 02
     s02Kicker: "ProMedia Showreel",
     s02Title: "Production Reel & Verified Samples",
-    s02Lead: "Verified video and location photography from ProMedia's project materials, alongside selected original documentary concepts currently in ProMedia's development slate.",
+    s02Lead: "Verified video and location photography from ProMedia's project materials showcasing field production capabilities.",
     s02PlayOverlay: "Play Promotional Reel",
     s02VideoTitle: "ProMedia Video Showcase",
     s02VideoMeta: "Verified local video asset included in project materials",
@@ -444,14 +436,6 @@ window.I18N = {
     s02Gal4Desc: "Location visuals of historic Arab colonnades and living markets",
     s02Gal5Title: "Conceptual Historical Visual",
     s02Gal5Desc: "Conceptual desert caravan illustration — clearly distinguished from archival photos",
-    s02ProjectsTitle: "Selected Projects in ProMedia's Documentary Slate",
-    s02Proj1Name: "WARDIYA",
-    s02Proj1Sub: "Every Shift Has a Story — Human & social documentary series (13 × 26 min)",
-    s02Proj1Note: "Conceptual reference image from project dossier — not an approved character or location",
-    s02Proj2Name: "UNTOLD STORIES",
-    s02Proj2Sub: "Fact-based social documentary uncovering the untold layers behind public narratives (13 × 26 min)",
-    s02Proj3Name: "BEYOND THE MAP",
-    s02Proj3Sub: "Geographic and cultural documentary exploring Arab communities from within (13 × 26 min)",
 
     // SECTION 03
     s03Kicker: "Program Introduction",
