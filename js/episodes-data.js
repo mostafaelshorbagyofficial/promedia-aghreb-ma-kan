@@ -1,7 +1,6 @@
 /* ==========================================================================
-   SEASON ONE: 13 OFFICIAL EPISODES — COMPLETE BILINGUAL DATA (AR / EN)
-   Preserves historical accuracy and distinguishes verified evidence from
-   disputed or varying historical accounts.
+   SEASON ONE: 13 OFFICIAL EPISODES — AUTHORITATIVE BILINGUAL DATA (AR / EN)
+   Aligned verbatim with the official Arabic pitch document for «أغرب ما كان»
    ========================================================================== */
 
 window.EPISODES_DATA = [
@@ -11,36 +10,36 @@ window.EPISODES_DATA = [
     region: "arab",
     ar: {
       title: "الحاكم الذي سيطر على حياة الناس",
-      subtitle: "الحاكم بأمر الله",
-      era: "القاهرة الفاطمية · 996 – 1021م",
-      excerpt: "مراسيم استثنائية طالت الليل والنهار والأسواق والطعام، لتكشف جدلًا تاريخيًا واسعًا حول شخصية أحد أكثر حكام العصر الفاطمي إثارةً للخلاف بين المؤرخين.",
-      context: "تولى الحاكم بأمر الله الخلافة الفاطمية في سن مبكرة عام 996م في ظرف سياسي واقتصادي مضطرب شهد أزمات في فيضان النيل وتنافسًا على النفوذ داخل القصر. تذكر المصادر التاريخية — مع تباين واضح في مواقف مؤلفيها — صدور مراسيم متعاقبة وغير مألوفة نظّمت أوقات العمل ليلًا، ومنعت أنواعًا معينة من الأطعمة والمشروبات، وفرضت قيودًا على الحركة في الأسواق، إلى جانب تأسيسه لدار الحكمة. وتُظهر المقارنة بين روايات المقريزي وابن تغري بردي والأنطاكي أن بعض الأخبار موثقة في سجلات الدواوين، بينما حملت روايات أخرى طابعًا جداليًا أو سياسيًا من خصومه.",
-      question: "هل كانت مراسيم الحاكم بأمر الله نزوة فردية غريبة، أم محاولة متشددة لإعادة فرض هيبة الدولة وضبط الشارع القاهري وسط أزمات متلاحقة؟",
-      opening: "مشهد بصري ليلي لأسواق القاهرة الفاطمية المضاءة بالمشاعل بينما تُغلق الدكاكين نهارًا؛ يظهر المقدم في الاستوديو وهو يقلب مخطوطة تاريخية متسائلًا: كيف يمكن لمدينة كاملة أن تقلب ليلها نهارًا بقرار واحد؟",
-      treatment: "يجمع السرد بين قراءة مقتطفات من حوليات العصر الفاطمي وخرائط متحركة لشوارع القاهرة القديمة (بين القصرين وباب زويلة)، مع موشن جرافيك يفصل بوضوح بين المراسيم الثابتة في المصادر المتعددة والروايات المختلف حول تفسيرها أو دافعها.",
-      ending: "نهاية مفتوحة وتأملية تتوقف عند اختفائه الغامض في جبل المقطم عام 1021م، موضحةً كيف بقي الحاكم بأمر الله نموذجًا يثبت أن قراءة التاريخ تتطلب التمييز بين النص الموثق والرواية الجدالية.",
+      subtitle: "الحاكم بأمر الله.. أغرب من حكم القاهرة الفاطمية",
+      era: "القاهرة الفاطمية",
+      excerpt: "في فترة من تاريخ الدولة الفاطمية، ارتبط اسم الخليفة الحاكم بأمر الله بمجموعة من القرارات التي أثارت جدلًا واسعًا وتدخلت في تفاصيل الحياة اليومية لسكان القاهرة.",
+      context: "في فترة من تاريخ الدولة الفاطمية، ارتبط اسم الخليفة الحاكم بأمر الله بمجموعة من القرارات التي أثارت جدلًا واسعًا، وتدخلت في تفاصيل الحياة اليومية لسكان القاهرة. من القيود التي فُرضت على خروج النساء، إلى تنظيم بعض الممارسات الاجتماعية والتجارية، وصولًا إلى روايات تاريخية تتحدث عن منع أطعمة بعينها، مثل الملوخية. تعود الحلقة إلى عصر الحاكم بأمر الله، وتستكشف طبيعة هذه القرارات، والظروف التي أحاطت بها، وكيف انعكست على حياة الناس في القاهرة. كما تميز الحلقة بين الوقائع التي تؤكدها المصادر التاريخية والروايات التي تحتاج إلى مزيد من التحقق.",
+      question: "كيف وصل حاكم إلى التدخل في تفاصيل الحياة اليومية للناس، حتى ما يأكلونه وما يرتدونه؟",
+      opening: "تبدأ الصورة بلقطة قريبة لمائدة طعام في أجواء قاهرية تاريخية، ثم تتوقف يد قبل تناول الطعام، ويتداخل المشهد مع أبواب مدينة تُغلق وملابس تُرتب. يظهر المقدم في مواجهة الكاميرا ويسأل: كيف يمكن أن تمتد قرارات الحاكم إلى تفاصيل الحياة اليومية؟ ثم يظهر عنوان الحلقة.",
+      treatment: "ينتقل المقدم من المشهد الافتتاحي إلى خريطة القاهرة الفاطمية، ثم إلى صورة الحاكم بأمر الله. تُعرض القرارات في وحدات بصرية متتابعة: حركة الناس في الشوارع، خروج النساء، الممارسات الاجتماعية والتجارية، ثم رواية الملوخية. تظهر العبارات المفتاحية على الشاشة، مع تمييز بصري واضح بين ما تؤكده المصادر وما يرد في الروايات التي تحتاج إلى تحقق. يتصاعد السرد من القرار إلى أثره على تفاصيل الحياة اليومية.",
+      ending: "يعود المقدم إلى المائدة التي افتتحت بها الحلقة، بينما تتراجع الصورة تدريجيًا إلى مشهد بانورامي للقاهرة. يختتم بسؤال دلالي عن حدود تدخل السلطة في حياة الناس، مع إبقاء التمييز بين الوقائع والروايات حاضرًا على الشاشة.",
       sequence: [
-        "افتتاحية بصرية: خريطة القاهرة الفاطمية تتحول من ضوء النهار إلى إضاءة المشاعل الليلية.",
-        "عرض المراسيم الموثقة عبر بطاقات أرشيفية ومقارنتها بالأزمات الاقتصادية ومستوى النيل.",
-        "إعادة بناء بصري معلّمة بوضوح لمشهد منادي السوق يقرأ مرسومًا رسميًا أمام الناس.",
-        "ختام في الاستوديو يربط بين دار الحكمة والمراسيم الصارمة لكشف تعقيد الشخصية التاريخية."
+        "افتتاح بصري للمائدة والمدينة.",
+        "ظهور المقدم وطرح السؤال، ثم انتقال بخريطة وزمن الحدث.",
+        "عرض القرارات تباعًا برسوم ومشاهد توضيحية.",
+        "فقرة تحقق بصري تفرق بين المؤكد والرواية، وخاتمة تعود إلى صورة الحياة اليومية."
       ]
     },
     en: {
       title: "The Ruler Who Controlled Everyday Life",
-      subtitle: "Al-Hakim bi-Amr Allah",
-      era: "Fatimid Cairo · 996 – 1021 CE",
-      excerpt: "Extraordinary decrees regulating day, night, markets, and food reveal a deep historiographical debate surrounding one of the most contested rulers of the Fatimid era.",
-      context: "Al-Hakim bi-Amr Allah ascended to the Fatimid caliphate young in 996 CE during a turbulent period marked by Nile flood crises and palace rivalries. Historical chronicles—written from sharply differing perspectives—record unusual decrees shifting commerce to nighttime, banning specific foods, and restricting market movement, alongside his founding of Dar al-Hikma (the House of Wisdom). Comparing accounts by al-Maqrizi, Ibn Taghribirdi, and Yahya of Antioch highlights what is corroborated across records versus accounts shaped by polemical or political hostility.",
-      question: "Were Al-Hakim's decrees mere personal eccentricity, or an austere attempt to reassert state control over Cairo during recurring crises?",
-      opening: "A nocturnal visual opening of Fatimid Cairo's lantern-lit markets while shops stand shuttered by day; the presenter opens in the studio with a manuscript, asking how a single decree could invert a city's rhythm.",
-      treatment: "Blends readings from Fatimid-era chronicles with animated maps of historic Cairo (Bayn al-Qasrayn and Bab Zuweila) and motion graphics clearly separating corroborated decrees from disputed interpretations.",
-      ending: "A reflective closing examining his mysterious disappearance in the Muqattam hills in 1021 CE, demonstrating why responsible history must distinguish verified records from polemical narratives.",
+      subtitle: "Al-Hakim bi-Amr Allah… The Strangest Ruler of Fatimid Cairo",
+      era: "Fatimid Cairo",
+      excerpt: "During the Fatimid era, Caliph Al-Hakim bi-Amr Allah became associated with controversial decrees that reached into the everyday lives of Cairo's residents.",
+      context: "During a notable period of Fatimid rule, Caliph Al-Hakim bi-Amr Allah issued controversial decrees intervening in the daily routines of Cairo's residents—from restrictions on women's movement and regulations on social and commercial life to historical accounts mentioning bans on specific foods such as molokhia. The episode revisits his era, explores the nature and circumstances of these decisions, and clearly distinguishes between facts corroborated by historical sources and accounts requiring further verification.",
+      question: "How did a ruler come to intervene in people's everyday details—even what they ate and wore?",
+      opening: "Opens with a close-up of a traditional Cairo dining table as a hand pauses before eating, intercut with city gates closing and garments being arranged. The presenter faces the camera to ask how a ruler's decrees could reach everyday life, followed by the episode title.",
+      treatment: "Moves from the opening into an animated map of Fatimid Cairo and imagery of Al-Hakim bi-Amr Allah, presenting decrees in sequential visual chapters with clear on-screen separation between verified records and disputed accounts.",
+      ending: "Returns to the opening dining table as the camera pulls back to a panoramic view of Cairo, closing with a reflective question on the limits of state intervention while preserving the distinction between fact and chronicle.",
       sequence: [
-        "Opening visual: animated map of Fatimid Cairo shifting from daylight to torchlit night.",
-        "Archival cards contrasting documented decrees with Nile flood and economic pressures.",
-        "Clearly labeled visual reconstruction of a market crier announcing an official edict.",
-        "Studio closing connecting Dar al-Hikma and strict edicts to reveal a complex historical era."
+        "Visual opening of the dining table and historic Cairo.",
+        "Presenter question followed by map and timeline transition.",
+        "Sequential graphic presentation of the decrees and daily impact.",
+        "Visual fact-check separating confirmed records from accounts, returning to daily life."
       ]
     }
   },
@@ -50,36 +49,36 @@ window.EPISODES_DATA = [
     region: "europe",
     ar: {
       title: "ضريبة على اللحية!",
-      subtitle: "بطرس الأكبر",
-      era: "روسيا القيصرية · 1698 – 1725م",
-      excerpt: "عملة معدنية خاصة كان على الرجل الروسي حملها ليثبت أنه دفع ثمن احتفاظه بلحيته في سباق قيصري محموم نحو التحديث الأوروبي.",
-      context: "عقب عودة القيصر بطرس الأكبر من «السفارة الكبرى» في أوروبا الغربية عام 1698م، أطلق برنامجًا جذريًا لتغريب روسيا وتحديث إدارتها وجيشها ومظهر نخبتها. في ذلك السياق، فُرضت ضريبة رسمية على اللحى تُسدَّد وفق الطبقة الاجتماعية، ويحصل دافعها على رمز معدني (تذكرة نحاسية أو فضية) يحمل عبارة «الضريبة مدفوعة». بينما أُعفي الفلاحون في قراهم ورجال الدين الأرثوذكس، واجهت الضريبة مقاومة ثقافية ودينية واسعة لأن اللحية كانت رمزًا دينيًا وهوياتيًا راسخًا.",
-      question: "لماذا يرى حاكم أن شكل وجه مواطنيه هو البوابة الأولى لتحديث إمبراطورية كاملة؟",
-      opening: "لقطة مقربة جدًا لعملة نحاسية روسية تاريخية نُقش عليها رسم لحية وعبارة «المال مدفوع»؛ ثم ينتقل الكادر إلى المقدم متسائلًا: متى أصبح الاحتفاظ باللحية يحتاج إلى إيصال ضريبي؟",
-      treatment: "توظيف بورتريهات تاريخية لبطرس الأكبر ولوحات ساخرة (لوبيك) من القرن الثامن عشر، مع رسوم بيانية تشرح شرائح الضريبة حسب الطبقة الاجتماعية، وخريطة متحركة لرحلة السفارة الكبرى إلى هولندا وإنجلترا.",
-      ending: "تكشف الحلقة أن الضريبة لم تكن تهدف إلى جمع المال بقدر ما كانت أداة رمزية لفرض هوية جديدة، وأن الصدام بين التحديث الفوقي والهوية الثقافية يتكرر في تاريخ الدول بصور مختلفة.",
+      subtitle: "بطرس الأكبر.. عندما أصبحت اللحية مصدرًا للضرائب",
+      era: "روسيا القيصرية",
+      excerpt: "في روسيا، لم تكن اللحية مجرد مظهر شخصي، بل تحولت في عهد القيصر بطرس الأكبر إلى قضية مرتبطة بمشروعه لتحديث المجتمع الروسي.",
+      context: "في روسيا، لم تكن اللحية مجرد مظهر شخصي، بل تحولت في عهد القيصر بطرس الأكبر إلى قضية مرتبطة بمشروعه لتحديث المجتمع الروسي. فقد فرض القيصر ضريبة على الرجال الذين أرادوا الاحتفاظ بلحاهم، ضمن محاولاته لتغيير المظاهر التقليدية وتقريب المجتمع الروسي من النموذج الأوروبي. تستعرض الحلقة كيف تحولت اللحية إلى رمز للصراع بين التقاليد والتحديث، وكيف تعامل المجتمع مع هذا القرار، وما قصة الرموز التي كانت تُمنح لمن دفعوا الضريبة.",
+      question: "لماذا قرر حاكم أن يجعل الاحتفاظ باللحية أمرًا يحتاج إلى دفع ضريبة؟",
+      opening: "لقطة قريبة لوجه رجل بلحية، ثم تظهر بجوار صورته وثيقة ضريبية ورمز دفع. يمر المقدم أمام شاشة تعرض صورة روسيا في عهد بطرس الأكبر، ويطرح المفارقة: كيف أصبحت اللحية أمرًا تفرض عليه ضريبة؟",
+      treatment: "يبدأ السرد من اللحية بوصفها مظهرًا شخصيًا، ثم يتسع إلى مشروع تحديث المجتمع الروسي. تستخدم الشاشة مقارنة بصرية بين المظهر التقليدي والنموذج الأوروبي الذي سعى القيصر إلى التقريب منه. تُعرض فكرة الضريبة والرموز التي كانت تُمنح لمن دفعوها في رسوم توضيحية متتابعة، مع إبقاء المقدم قائدًا للحكاية.",
+      ending: "لقطة للرمز الذي كان يُمنح لدافع الضريبة، ثم تتسع الصورة لتضم وجوهًا مختلفة من المجتمع الروسي. ينهي المقدم الحكاية بالتأكيد على المفارقة بين اختيار شخصي وسياسة تحديث تقودها الدولة.",
       sequence: [
-        "لقطة مقربة للرمز المعدني التاريخي لضريبة اللحية مع توثيق تاريخه (1705م).",
-        "خريطة متحركة لرحلة بطرس الأكبر الأوروبية وعودته إلى موسكو.",
-        "موشن جرافيك يوضح الفئات المشمولة بالضريبة والفئات المعفاة منها.",
-        "مقارنة بصرية بين الزي الروسي التقليدي والزي الأوروبي الذي فرضه القيصر."
+        "تفصيل بصري للحية وسؤال المقدم.",
+        "خريطة روسيا وصورة بطرس الأكبر.",
+        "شرح مشروع التحديث وتمثيل بصري للضريبة والرموز.",
+        "خاتمة تضع اللحية في قلب الصراع بين التقاليد والتحديث."
       ]
     },
     en: {
       title: "A Tax on Beards!",
-      subtitle: "Peter the Great",
-      era: "Tsardom of Russia · 1698 – 1725 CE",
-      excerpt: "A stamped metal token that Russian men had to carry to prove they had paid for the right to keep their beards during a rapid imperial modernization drive.",
-      context: "Returning from his 'Grand Embassy' across Western Europe in 1698, Tsar Peter the Great launched a sweeping campaign to modernize Russia's state, military, and elite culture. As part of this push, he introduced an official beard tax tiered by social class; payers received a copper or silver token stamped 'money taken.' While Orthodox clergy and peasants inside their villages were exempt, the tax triggered intense cultural and religious backlash because beards held deep spiritual and traditional significance.",
-      question: "Why would an emperor treat the facial hair of his subjects as the frontline of imperial modernization?",
-      opening: "An extreme close-up of an authentic 18th-century Russian beard token engraved with a beard and 'money taken,' cutting to the presenter asking when growing a beard required a government receipt.",
-      treatment: "Uses historical portraits of Peter the Great, 18th-century Russian lubok prints, animated charts of the tiered tax brackets, and an animated map tracing the Grand Embassy through the Netherlands and England.",
-      ending: "Reveals that the tax was less about revenue than symbolic cultural engineering—illustrating the timeless tension between top-down modernization and deep-rooted identity.",
+      subtitle: "Peter the Great… When Beards Became a Source of Tax Revenue",
+      era: "Tsardom of Russia",
+      excerpt: "In Russia under Tsar Peter the Great, the beard ceased to be a personal choice and became a central symbol in his drive to modernize Russian society.",
+      context: "Under Tsar Peter the Great, beards became tied directly to his project to modernize Russia and align it with the European model. He levied a tax on men wishing to keep their beards, issuing special tokens to taxpayers. The episode explores how facial hair became a flashpoint between tradition and modernization and how society responded.",
+      question: "Why did a ruler decide that keeping a beard required paying a tax?",
+      opening: "A close-up of a bearded man beside a tax document and beard token; the presenter walks before a screen displaying Peter the Great's Russia and poses the paradox.",
+      treatment: "Expands from personal appearance to imperial modernization, using visual comparisons between traditional Russian dress and European styles alongside animated graphics of the tax tokens.",
+      ending: "Closes on the taxpayer token pulling back to diverse faces of Russian society, underscoring the tension between personal choice and state-led modernization.",
       sequence: [
-        "Macro visual of the historical beard tax token with date callout (1705).",
-        "Animated map of Peter the Great's Grand Embassy across Western Europe.",
-        "Motion-graphic breakdown of taxed classes versus exempted groups.",
-        "Visual comparison of traditional boyar attire and mandated European dress."
+        "Visual detail of the beard and presenter hook.",
+        "Map of Russia and portrait of Peter the Great.",
+        "Modernization project explainer and tax token graphics.",
+        "Closing framing the beard within the clash of tradition and reform."
       ]
     }
   },
@@ -89,36 +88,36 @@ window.EPISODES_DATA = [
     region: "europe",
     ar: {
       title: "ضريبة على البول!",
-      subtitle: "الإمبراطورية الرومانية",
-      era: "روما الإمبراطورية · 69 – 79م",
-      excerpt: "ضريبة أثارت سخرية الرومان لكنها موّلت خزينة روما المفلسة وأنجبت واحدة من أشهر العبارات الاقتصادية في التاريخ: «المال لا رائحة له».",
-      context: "تولى الإمبراطور فسباسيان الحكم عام 69م بعد «عام الأباطرة الأربعة» فوجد خزينة روما شبه فارغة. فرض ضريبة على توزيع البول المجموع من المراحيض العامة، إذ كان يمثل مادة صناعية أساسية غنية بالأمونيا في دباغة الجلود وغسل الأقمشة الصوفية وتنظيفها في روما القديمة. وتروي المصادر الرومانية الكلاسيكية (سويتونيوس وكاسيوس ديو) الواقعة الشهيرة حين اعترض ابنه تيتوس على قذارة مصدر الضريبة، فقرّب فسباسيان عملة ذهبية من أنفه وسأله إن كانت رائحتها تزعجه، فأصبحت عبارة «Pecunia non olet» مثلًا عالميًا.",
-      question: "كيف تحولت مادة مهملة إلى ركيزة في الاقتصاد الصناعي الروماني ومصدر لتمويل مشاريع الإمبراطورية الكبرى؟",
-      opening: "مشهد بصري لعملات رومانية قديمة وصور أثرية لمدرج الكولوسيوم؛ يطرح المقدم المفارقة: هل تعلم أن ضريبة غريبة من مراحيض روما ساهمت في إنعاش الخزينة التي بنت أعظم معالمها؟",
-      treatment: "دمج لوحات ونقوش رومانية أثرية مع رسوم توضيحية كيميائية مبسطة تشرح دور الأمونيا في ورش الغسيل الرومانية (Fullonicae)، مع الإشارة بوضوح إلى المصادر الكلاسيكية التي نقلت الحوار بين فسباسيان وتيتوس.",
-      ending: "توضح الحلقة كيف تكشف الضرائب الغريبة عن بنية الاقتصاد اليومي في العصور القديمة، وتعيد وضع عبارة «المال لا رائحة له» في سياقها التاريخي الحقيقي.",
+      subtitle: "الإمبراطورية الرومانية.. عندما أصبح البول مصدرًا للدخل",
+      era: "الإمبراطورية الرومانية",
+      excerpt: "عرفت الإمبراطورية الرومانية ضريبة ارتبطت بتجارة البول الذي كان يُجمع ويُستخدم في تنظيف الملابس ومعالجة الجلود في عهد الإمبراطور فسبازيان.",
+      context: "قد يبدو الأمر مستحيلًا، لكن الإمبراطورية الرومانية عرفت ضريبة ارتبطت بتجارة البول الذي كان يُجمع ويُستخدم في بعض الصناعات، ومنها تنظيف الملابس ومعالجة الجلود. ارتبطت هذه الضريبة بالإمبراطور فسبازيان، وأصبحت واحدة من أغرب الوقائع المالية في التاريخ الروماني. تعود الحلقة إلى روما القديمة، لتكتشف كيف كانت تُدار بعض الأنشطة الاقتصادية، ولماذا قررت السلطة فرض ضرائب على تجارة تبدو غريبة بمقاييس عصرنا. كما تتناول القصة المرتبطة بالمقولة الشهيرة التي تُترجم بمعنى أن المال لا تفوح منه رائحة.",
+      question: "كيف تحول شيء كان يتخلص منه الناس إلى مصدر دخل للإمبراطورية؟",
+      opening: "تبدأ الحلقة بلقطة توحي بمشهد من سوق روماني قديم، ثم تنتقل الكاميرا إلى أوانٍ ومشهد صناعي توضيحي، قبل ظهور المقدم وهو يطرح السؤال غير المتوقع عن مصدر دخل ارتبط بشيء يتخلص منه الناس.",
+      treatment: "يعود المقدم بالمشاهد إلى روما القديمة عبر خريطة ولقطات للمدينة، ثم يشرح استخدام البول في تنظيف الملابس ومعالجة الجلود. تظهر رسوم مبسطة لمسار الجمع والاستخدام والتجارة، ثم يُقدَّم ارتباط الضريبة بالإمبراطور فسبازيان. وفي المحور الأخير تظهر المقولة الشهيرة بصياغتها المعنوية على الشاشة، مع ربطها بسياق القصة.",
+      ending: "تتوقف الصورة عند عملة رومانية، ثم تنتقل إلى العبارة التي تلخص المفارقة: المال لا تفوح منه رائحة. يختتم المقدم الحكاية بلقطة للمدينة وأسواقها.",
       sequence: [
-        "لقطات أرشيفية للكولوسيوم وعملات فسباسيان الذهبية مع بطاقة زمنية (69م).",
-        "موشن جرافيك يشرح دورة جمع البول واستخدامه الصناعي في غسل التوجا ودباغة الجلود.",
-        "عرض نصي موثق لرواية سويتونيوس حول حوار فسباسيان وابنه تيتوس.",
-        "ختام يربط الضريبة بأثرها اللغوي الباقي حتى اليوم في تسمية المراحيض العامة في عدة لغات أوروبية."
+        "مفارقة افتتاحية وسؤال مباشر.",
+        "خريطة روما وإعادة تصور بصري لعملية الجمع والاستخدام الصناعي.",
+        "ظهور فسبازيان والضريبة وإبراز المقولة الشهيرة.",
+        "نهاية على العملة الرومانية وأسواق المدينة."
       ]
     },
     en: {
       title: "A Tax on Urine!",
-      subtitle: "The Roman Empire",
-      era: "Imperial Rome · 69 – 79 CE",
-      excerpt: "A mocked imperial levy that helped rescue Rome's bankrupt treasury and gave the world one of its most enduring economic aphorisms: 'Money does not stink.'",
-      context: "Emperor Vespasian took power in 69 CE after the chaotic Year of the Four Emperors and inherited a depleted treasury. He levied a tax on the commercial collection of urine from public latrines—a vital ammonia-rich industrial resource used by Roman tanners and fullers (launderers) to clean woolens and process leather. Classical historians Suetonius and Cassius Dio recount that when his son Titus objected to the tax's unsavory source, Vespasian held a gold coin to his nose and asked whether its odor offended him—immortalizing the phrase 'Pecunia non olet.'",
-      question: "How did an overlooked waste product become an essential pillar of Roman industry and imperial fiscal recovery?",
-      opening: "Archival visuals of Roman gold coins and the Colosseum; the presenter introduces the paradox of how a tax on Rome's public latrines helped stabilize the treasury behind its greatest monuments.",
-      treatment: "Combines Roman archaeological reliefs with clean infographic explainers on ammonia's role in Roman fulleries (fullonicae), explicitly attributing the Vespasian-Titus exchange to Suetonius and Cassius Dio.",
-      ending: "Shows how seemingly absurd taxes expose the real mechanics of ancient daily economies, restoring 'money has no smell' to its genuine historical context.",
+      subtitle: "The Roman Empire… When Urine Became a Source of Revenue",
+      era: "Roman Empire",
+      excerpt: "Imperial Rome levied a tax on the commercial trade of urine used in laundering clothes and tanning leather under Emperor Vespasian.",
+      context: "Improbable as it sounds, the Roman Empire taxed the collection and trade of urine used in industries such as laundering woolens and tanning leather. Linked to Emperor Vespasian, this levy became one of Rome's strangest fiscal measures and gave rise to the famous saying that money has no smell.",
+      question: "How did something people discarded become a source of revenue for an empire?",
+      opening: "Opens on an ancient Roman market shifting to vessels and an illustrative workshop scene before the presenter asks how waste became imperial income.",
+      treatment: "Maps ancient Rome, illustrates the collection-to-industry chain with clean graphics, introduces Vespasian's tax, and contextualizes the enduring proverb on screen.",
+      ending: "Holds on a Roman coin beside the phrase 'Money has no smell,' closing over Rome's historic markets.",
       sequence: [
-        "Visual opening of the Colosseum and Vespasian's coinage (69 CE).",
-        "Motion-graphic explainer of Roman fulleries and leather-tanning supply chains.",
-        "On-screen citation of Suetonius's classical account of Vespasian and Titus.",
-        "Closing noting the linguistic legacy preserved in European terms like 'vespasienne'."
+        "Opening paradox and direct question.",
+        "Map of Rome and visual reconstruction of industrial use.",
+        "Vespasian's levy and the famous proverb.",
+        "Closing on a Roman coin and marketplace."
       ]
     }
   },
@@ -128,36 +127,36 @@ window.EPISODES_DATA = [
     region: "europe",
     ar: {
       title: "اليوم الذي لم يكن موجودًا!",
-      subtitle: "30 فبراير في السويد",
-      era: "مملكة السويد · 1700 – 1712م",
-      excerpt: "كيف استيقظ السويديون ذات شتاء على تاريخ رسمي اسمه 30 فبراير بسبب محاولة مرتبكة للانتقال بين التقويمين اليولياني والغريغوري؟",
-      context: "قررت السويد عام 1700م الانتقال التدريجي من التقويم اليولياني إلى التقويم الغريغوري عبر إلغاء الأيام الكبيسة على مدى أربعين عامًا بدل القفز الفوري لإحدى عشرة ليلة. أُلغي يوم 29 فبراير عام 1700م، لكن اندلاع حرب الشمال العظمى أربك الإدارة السويدية فاستُبقي يوما 29 فبراير في عامي 1704 و1708م. وهكذا وجدت السويد نفسها في تقويم فريد يختلف بيوم عن التقويم اليولياني وبعشرة أيام عن الغريغوري! وفي عام 1712م، أمر الملك كارل الثاني عشر بالعودة إلى التقويم اليولياني بإضافة يوم استثنائي هو «30 فبراير 1712م».",
-      question: "كيف يمكن لخطأ إداري بسيط في حساب الزمن أن يخلق يومًا حقيقيًا وموثقًا في السجلات الرسمية لا يوجد في أي تقويم آخر؟",
-      opening: "تأثير بصري لتقويم ورقي تتسارع صفحاته ليتوقف فجأة عند بطاقة مكتوب عليها «30 فبراير 1712»؛ يتساءل المقدم: هل هذا خطأ طباعي أم يوم عاشه الناس بالفعل؟",
-      treatment: "موشن جرافيك زمني شديد الوضوح يقارن بين التقويم اليولياني والغريغوري والتقويم السويدي المؤقت، مدعومًا بصور أرشيفية لوثائق كنسية ورسمية سويدية مؤرخة بيوم 30 فبراير 1712م.",
-      ending: "تنتقل الحلقة إلى عام 1753م حين اعتمدت السويد أخيرًا التقويم الغريغوري بقفزة واحدة، لتخلص إلى أن تنظيم الزمن نفسه قرار سياسي وتاريخي قابل للارتباك.",
+      subtitle: "30 فبراير.. عندما اختل التقويم في السويد",
+      era: "السويد · 1712م",
+      excerpt: "في عام 1712، شهدت السويد تاريخًا استثنائيًا بوجود يوم 30 فبراير نتيجة سلسلة من محاولات تعديل نظام التقويم والعودة إلى النظام السابق.",
+      context: "هل يمكن أن يحتوي شهر فبراير على 30 يومًا؟ في عام 1712، شهدت السويد تاريخًا استثنائيًا بوجود يوم 30 فبراير، نتيجة سلسلة من محاولات تعديل نظام التقويم والعودة إلى النظام السابق. تتناول الحلقة القصة الكاملة وراء هذا اليوم غير المعتاد، وتشرح كيف أدى اختلاف أنظمة التقويم والتعديلات الزمنية إلى ظهور تاريخ يبدو مستحيلًا. كما تكتشف كيف حاولت الدول الأوروبية تنظيم الزمن، ولماذا لم يكن التقويم الذي نستخدمه اليوم نتيجة اتفاق تاريخي بسيط.",
+      question: "كيف ظهر يوم إضافي في شهر يُعرف بأنه أقصر شهور السنة؟",
+      opening: "شاشة تقويم لشهر فبراير تتتابع أيامه حتى تصل إلى خانة غير مألوفة تحمل رقم 30. يتوقف العدّ، ويظهر المقدم أمام شاشة التقويم ليسأل كيف أمكن أن يوجد هذا اليوم؟",
+      treatment: "يضع المقدم المشاهد في السويد عام 1712 باستخدام خريطة وخط زمني. تُعرض محاولات تعديل التقويم والعودة إلى النظام السابق عبر صفحات تقويم متحركة، مع توضيح اختلاف الأنظمة والتعديلات الزمنية. ينتقل السرد من الحالة السويدية إلى محاولات الدول الأوروبية تنظيم الزمن، دون تحويل الحلقة إلى شرح تقني جاف.",
+      ending: "تعود الشاشة إلى تقويم فبراير، وتظهر خانة 30 فبراير ثم تتلاشى لتبقى صفحة التقويم المعتاد. ينهي المقدم بسؤال عن مدى بداهة النظام الذي نقيس به الزمن اليوم.",
       sequence: [
-        "تقويم بصري متحرك يتوقف بصدمة عند «30 فبراير 1712».",
-        "شرح مبسط بالرسوم البيانية للفرق بين التقويمين اليولياني والغريغوري.",
-        "عرض خريطة حرب الشمال العظمى وتأثيرها في تعطيل خطة التعديل الزمني.",
-        "وثيقة أرشيفية سويدية مؤرخة بـ 30 فبراير مع ختام حول التحول النهائي عام 1753م."
+        "تقويم متحرك ومفارقة اليوم الثلاثين وسؤال المقدم.",
+        "خريطة السويد وخط زمني لعام 1712.",
+        "شرح محاولات تعديل التقويم ومقارنة بصرية بين أنظمة التقويم.",
+        "إغلاق بصري على صفحة فبراير وتلاشي خانة اليوم الثلاثين."
       ]
     },
     en: {
       title: "The Day That Never Existed!",
-      subtitle: "February 30 in Sweden",
-      era: "Kingdom of Sweden · 1700 – 1712 CE",
-      excerpt: "How Swedes woke up to an official date called February 30 after a disrupted attempt to transition from the Julian to the Gregorian calendar.",
-      context: "In 1700, Sweden decided to transition gradually from the Julian to the Gregorian calendar by omitting leap days over 40 years rather than skipping 11 days at once. February 29 was dropped in 1700, but the Great Northern War disrupted administration and leap days were mistakenly kept in 1704 and 1708. Sweden ended up on a unique calendar one day ahead of the Julian and ten days behind the Gregorian. In 1712, King Charles XII ordered a return to the Julian calendar by inserting an extraordinary double leap day: February 30, 1712.",
-      question: "How could an administrative calendar oversight create a real, legally documented date absent from every standard calendar?",
-      opening: "An animated paper calendar flipping rapidly before freezing on 'February 30, 1712'; the presenter asks whether it is a printing mistake or a day people actually lived through.",
-      treatment: "Crystal-clear motion graphics comparing Julian, Gregorian, and interim Swedish dates side-by-side, supported by archival Swedish parish and official records dated February 30, 1712.",
-      ending: "Concludes in 1753 when Sweden finally adopted the Gregorian calendar in a single leap—reminding viewers that even measuring time is a human political construct.",
+      subtitle: "February 30… When Sweden's Calendar Went Off Track",
+      era: "Sweden · 1712",
+      excerpt: "In 1712, Sweden experienced an extraordinary February 30 following a series of interrupted calendar reforms and a reversion to the older system.",
+      context: "Could February ever have 30 days? In 1712, Sweden officially lived through February 30 after attempted calendar transitions and a subsequent return to the previous calendar. The episode unpacks how competing European calendar systems produced a seemingly impossible date.",
+      question: "How did an extra day appear in the shortest month of the year?",
+      opening: "An animated February calendar counts up before halting on an unusual square labeled 30; the presenter asks how such a date came to exist.",
+      treatment: "Places viewers in 1712 Sweden via map and timeline, using animated calendar pages to explain the reform and reversal without dry technical jargon.",
+      ending: "Returns to the February page as square 30 fades away, closing with a reflection on how taken-for-granted our measurement of time really is.",
       sequence: [
-        "Animated calendar sequence locking dramatically onto 'February 30, 1712'.",
-        "Clean graphic explainer contrasting the Julian and Gregorian calendar drift.",
-        "Animated map of the Great Northern War disrupting the calendar transition.",
-        "Archival Swedish record dated Feb 30, closing with the final 1753 reform."
+        "Animated calendar halting on February 30 and presenter hook.",
+        "Map of Sweden and 1712 timeline.",
+        "Visual comparison of calendar transitions.",
+        "Closing dissolve of February 30 back into the standard month."
       ]
     }
   },
@@ -167,36 +166,36 @@ window.EPISODES_DATA = [
     region: "europe",
     ar: {
       title: "الثورة التي أرادت تغيير الساعة!",
-      subtitle: "الثورة الفرنسية",
-      era: "فرنسا الثورية · 1793 – 1805م",
-      excerpt: "لم تكتفِ الثورة الفرنسية بإسقاط الملكية، بل حاولت إعادة اختراع اليوم ليصبح 10 ساعات، والأسبوع ليصبح 10 أيام، والعام ليبدأ من الصفر.",
-      context: "في ذروة التحولات الفكرية للثورة الفرنسية عام 1793م، أقرّ المؤتمر الوطني «التقويم الجمهوري الفرنسي» و«الزمن العشري» سعيًا لتوحيد المقاييس وفق النظام العشري وفصل الحياة العامة عن الإرث الملكي والديني القديم. قُسّم اليوم إلى 10 ساعات، وكل ساعة إلى 100 دقيقة، وكل دقيقة إلى 100 ثانية، كما قُسّم الشهر إلى ثلاثة أسابيع مدة كل منها 10 أيام (ديكاد). ورغم تصنيع ساعات عشرية مدهشة، اصطدم النظام بعادات الناس اليومية وارتفاع أيام العمل قبل العطلة، فأُوقف العمل بالزمن العشري سريعًا، ثم ألغى نابليون التقويم الجمهوري عام 1805م.",
-      question: "لماذا نجح الفرنسيون في فرض المتر والكيلوغرام على العالم كله، بينما فشلوا في تغيير الساعة والأسبوع؟",
-      opening: "ساعة جيب فرنسية أثرية من القرن الثامن عشر لا تتجاوز أرقامها الرقم 10؛ يضع المقدم ساعتين جنبًا إلى جنب: ساعة الـ12 ساعة وساعة الـ10 ساعات.",
-      treatment: "عرض أرشيفي لساعات عشرية محفوظة في المتاحف الفرنسية، مع موشن جرافيك تفاعلي يحوّل توقيتًا عاديًا إلى التوقيت العشري، ويشرح أسماء الشهور الثورية المرتبطة بالطبيعة والمواسم.",
-      ending: "تكشف الحلقة الفارق بين التغيير العلمي القابل للتبني (النظام المتري) والتغيير الأيديولوجي الذي يصطدم بالإيقاع البيولوجي والاجتماعي للبشر.",
+      subtitle: "الثورة الفرنسية.. عندما قرر الثوار إعادة اختراع الزمن",
+      era: "الثورة الفرنسية",
+      excerpt: "حاول الثوار الفرنسيون وضع نظام جديد للتقويم، وقسموا الأسبوع إلى عشرة أيام، كما جربوا نظامًا عشريًا للساعات والدقائق والثواني.",
+      context: "لم تكتفِ الثورة الفرنسية بتغيير نظام الحكم وإعادة تشكيل المجتمع، بل امتدت أفكارها إلى طريقة حساب الوقت نفسه. فقد حاول الثوار الفرنسيون وضع نظام جديد للتقويم، وقسموا الأسبوع إلى عشرة أيام، كما جربوا نظامًا عشريًا للساعات والدقائق والثواني. تعود الحلقة إلى هذه التجربة غير المألوفة، وتكشف لماذا أراد الثوار تغيير الطريقة التي يقيس بها الناس الزمن، وكيف تعامل المجتمع مع النظام الجديد، ولماذا لم يستمر طويلًا.",
+      question: "هل يمكن لثورة سياسية أن تغير حتى الطريقة التي نحسب بها ساعات يومنا؟",
+      opening: "ساعة حائط تتحرك عقاربها بصورة غير مألوفة، ثم تنقسم الشاشة إلى عشرة أجزاء تمهيدًا لفكرة الأسبوع ذي الأيام العشرة. يظهر المقدم وسط تكوين بصري للساعات والتقويم ويسأل إن كانت الثورة قادرة على إعادة اختراع الزمن.",
+      treatment: "تبدأ الحكاية من الثورة الفرنسية، ثم تنتقل إلى محاولات وضع تقويم جديد وتقسيم الأسبوع إلى عشرة أيام، وتجربة النظام العشري للساعات والدقائق والثواني. تُستخدم رسوم متحركة لوجه الساعة والتقويم لتبسيط الفكرة، مع خط زمني يوضح التجربة وكيف تعامل المجتمع معها ولماذا لم تستمر طويلًا.",
+      ending: "تتوقف الساعة العشرية، ثم تعود عقارب الساعة إلى شكلها المألوف. يواجه المقدم الكاميرا بسؤال ختامي حول حدود قدرة الثورات على تغيير عادات الناس اليومية.",
       sequence: [
-        "لقطة مقربة لساعة فرنسية عشرية ذات 10 ساعات من عام 1793م.",
-        "موشن جرافيك يقارن بين 10 ساعات عشرية و24 ساعة تقليدية.",
-        "استعراض أسماء الشهور الثورية وأسابيع الأيام العشرة وأثرها على العمال.",
-        "ختام يربط بين بقاء النظام المتري واختفاء الساعة العشرية."
+        "ساعة غير مألوفة وسؤال افتتاحي.",
+        "استحضار الثورة الفرنسية ورسوم للتقويم والأسبوع العشري.",
+        "شرح تجربة الساعات والدقائق والثواني وتفاعل المجتمع.",
+        "نهاية التجربة والعودة إلى الساعة المعتادة."
       ]
     },
     en: {
       title: "The Revolution That Tried to Change the Clock!",
-      subtitle: "The French Revolution",
-      era: "Revolutionary France · 1793 – 1805 CE",
-      excerpt: "Not content with toppling the monarchy, revolutionary France attempted to reinvent the day into 10 hours, the week into 10 days, and restart time at Year One.",
-      context: "At the height of the French Revolution in 1793, the National Convention introduced the French Republican Calendar and Decimal Time to decimalize measurements and sever civic life from royal and religious traditions. Days were divided into 10 hours of 100 decimal minutes each, and months into three 10-day 'décades.' Despite exquisite decimal clocks being manufactured, daily habits and worker resistance to fewer rest days doomed decimal time quickly, and Napoleon formally abolished the Republican calendar in 1805.",
-      question: "Why did France succeed in giving the world the meter and kilogram, yet fail to change the clock and the seven-day week?",
-      opening: "An archival 18th-century French pocket watch numbered only 1 to 10; the presenter places a 12-hour watch beside a 10-hour decimal dial.",
-      treatment: "Showcases museum-preserved decimal clocks alongside motion graphics converting standard times into decimal time and illustrating the nature-inspired revolutionary month names.",
-      ending: "Contrasts scientific standardization that endured (the metric system) with ideological redesigns that collided with deeply embedded social and human rhythms.",
+      subtitle: "The French Revolution… When Revolutionaries Reinvented Time",
+      era: "Revolutionary France",
+      excerpt: "French revolutionaries introduced a new calendar, split the week into ten days, and experimented with decimal hours, minutes, and seconds.",
+      context: "Beyond reshaping government and society, the French Revolution sought to redesign time itself—introducing a 10-day week and decimal hours, minutes, and seconds. The episode examines why revolutionaries pursued this experiment, how citizens reacted, and why it was short-lived.",
+      question: "Can a political revolution change even the way we count the hours of our day?",
+      opening: "A wall clock's hands sweep unusually as the screen splits into ten segments introducing the 10-day week; the presenter asks if a revolution can reinvent time.",
+      treatment: "Traces the revolutionary calendar and decimal clock through clean animated dials and timelines illustrating public adoption and eventual abandonment.",
+      ending: "The decimal clock halts and reverts to a familiar dial as the presenter questions the limits of revolutions in altering daily human habits.",
       sequence: [
-        "Macro shot of a 1793 French decimal clock face.",
-        "Side-by-side motion graphic comparing 10 decimal hours with 24 standard hours.",
-        "Visual tour of the revolutionary months and the 10-day workweek backlash.",
-        "Closing contrasting the enduring metric system with the abandoned decimal clock."
+        "Unusual decimal clock opening and presenter question.",
+        "Revolutionary calendar and 10-day week graphics.",
+        "Decimal hours/minutes explainer and societal response.",
+        "Return to the conventional clock face."
       ]
     }
   },
@@ -206,36 +205,36 @@ window.EPISODES_DATA = [
     region: "global",
     ar: {
       title: "الحرب التي خاضها الجيش ضد الطيور!",
-      subtitle: "حرب الإيمو",
-      era: "غرب أستراليا · نوفمبر – ديسمبر 1932م",
-      excerpt: "عملية عسكرية حقيقية بالمدافع الرشاشة ضد عشرين ألف طائر إيمو دمرت محاصيل القمح، وانتهت بخسارة معنوية وسخرية عالمية في الصحف والبرلمان.",
-      context: "بعد الحرب العالمية الأولى، مُنح جنود أستراليون سابقون أراضي زراعية في غرب أستراليا، ومع أزمة الكساد الكبير عام 1932م واجهوا كارثة غير متوقعة: هجرة نحو 20 ألف طائر إيمو نحو مزارع القمح بحثًا عن الغذاء والماء. استجاب وزير الدفاع بإرسال وحدة من المدفعية الملكية الأسترالية مزودة بمدفعي رشاش من طراز لويس وعشرة آلاف طلقة. غير أن سرعة الطيور وتفرقها في مجموعات صغيرة أفشل الكمائن العسكرية، وبعد أسابيع محدودة من الجدل الإعلامي والبرلماني انسحبت الوحدة العسكرية، ولجأت السلطات لاحقًا إلى نظام المكافآت وتشييد الأسوار.",
-      question: "كيف فشلت أسلحة جيش نظامي حديث أمام طيور لا تطير، وما الأزمة الاقتصادية الحقيقية التي كانت تختبئ خلف هذه القصة الطريفة؟",
-      opening: "عناوين صحف أسترالية أصلية من عام 1932م تعلن «انتصار الإيمو»؛ ينطلق المقدم بالسؤال: هل يمكن لجيش نظامي أن يخسر حملة مسلحة أمام طيور برية؟",
-      treatment: "صور أرشيفية حقيقية من أستراليا الثلاثينيات، وخرائط متحركة لمناطق القمح في غرب أستراليا، مع رسوم بيانية توضح عدد الطلقات المستهلكة والنتائج الفعلية المسجلة في التقارير الرسمية.",
-      ending: "تعيد الحلقة الحكاية من مجرد طرفة عسكرية إلى قصتها الاجتماعية الأعمق: معاناة المزارعين في زمن الكساد الكبير وحدود القوة العسكرية أمام التحديات البيئية.",
+      subtitle: "حرب الإيمو.. المواجهة الغريبة في أستراليا",
+      era: "أستراليا · 1932م",
+      excerpt: "في عام 1932، تحولت مشكلة أضرار طيور الإيمو للمحاصيل الزراعية في أستراليا إلى تدخل عسكري عُرف باسم «حرب الإيمو».",
+      context: "في عام 1932، وجدت السلطات الأسترالية نفسها أمام مشكلة زراعية غير معتادة، بعد أن تسببت أعداد كبيرة من طيور الإيمو في أضرار للمحاصيل الزراعية. لكن التعامل مع المشكلة لم يظل في حدود الحلول الزراعية، بل شهد تدخلًا عسكريًا، لتتحول الواقعة لاحقًا إلى واحدة من أشهر الحوادث التي عُرفت باسم «حرب الإيمو». تستعرض الحلقة خلفيات الأزمة، وأسباب تدخل الجيش، ولماذا أصبحت هذه الواقعة مادة للسخرية والجدل في التاريخ الأسترالي.",
+      question: "كيف تحولت مشكلة طيور في المزارع إلى عملية عسكرية أصبحت حديث العالم؟",
+      opening: "لقطة واسعة لأرض زراعية أسترالية، تقطعها حركة أسراب من طيور الإيمو، ثم تظهر خريطة أستراليا وعلامة على المنطقة الزراعية. يدخل المقدم إلى الكادر ويطرح السؤال الذي يحمل مفارقة الحلقة: كيف وصلت المشكلة إلى تدخل الجيش؟",
+      treatment: "يحدد المقدم زمن الواقعة بعام 1932، ويشرح الأضرار التي لحقت بالمحاصيل عبر صور ومواد أرشيفية أو إعادة تصور بصري. ينتقل السرد إلى قرار التدخل العسكري، مع خط زمني ورسوم توضيحية تشرح تطور الواقعة، ثم يوضح كيف تحولت إلى مادة للسخرية والجدل في التاريخ الأسترالي.",
+      ending: "يعود المشهد إلى الحقل، وتظهر الطيور في لقطة واسعة بينما تتراجع الخريطة إلى صورة أستراليا. يختتم المقدم بالمفارقة التي جعلت الواقعة تُعرف باسم حرب الإيمو.",
       sequence: [
-        "عناوين صحفية أرشيفية ساخرة من عام 1932م.",
-        "خريطة متحركة لهجرة طيور الإيمو إلى مزارع القمح في غرب أستراليا.",
-        "بيانات موثقة من تقارير الجيش الأسترالي حول مدفعي لويس والذخيرة.",
-        "ختام يوضح الحل الواقعي عبر الأسوار الزراعية ومعاناة مزارعي الكساد الكبير."
+        "مشهد الحقول والطيور وسؤال المقدم.",
+        "خريطة أستراليا وعام 1932 وعرض الأزمة الزراعية.",
+        "انتقال بصري إلى التدخل العسكري وتناول الجدل والسخرية.",
+        "خاتمة على المشهد الطبيعي الواسع."
       ]
     },
     en: {
       title: "The War an Army Fought Against Birds!",
-      subtitle: "The Emu War",
-      era: "Western Australia · Nov – Dec 1932",
-      excerpt: "A real military deployment armed with machine guns against 20,000 emus ravaging wheat crops—ending in parliamentary ridicule and press satire.",
-      context: "After World War I, Australian veterans settled farmland in Western Australia. Amid the Great Depression in 1932, roughly 20,000 migrating emus descended on their wheat crops. The defense minister dispatched Royal Australian Artillery soldiers equipped with two Lewis machine guns and 10,000 rounds of ammunition. The emus' speed and tendency to scatter into small groups thwarted ambushes; after weeks of negative press and parliamentary criticism, the army withdrew, and authorities later turned to bounties and barrier fencing.",
-      question: "How did flightless birds outmaneuver a modern military detachment—and what deeper economic crisis lay behind the headlines?",
-      opening: "Original 1932 Australian newspaper headlines declaring an 'Emu Victory'; the presenter asks how a regular military unit could be outfoxed by wild birds.",
-      treatment: "Authentic 1930s archival photography, animated maps of Western Australia's wheatbelt, and graphic stats from official military reports comparing rounds fired against outcomes.",
-      ending: "Reframes a famous historical curiosity into its real human story: struggling Depression-era farmers and the limits of military force against ecological realities.",
+      subtitle: "The Emu War… Australia's Unusual Confrontation",
+      era: "Australia · 1932",
+      excerpt: "In 1932, crop damage caused by flocks of emus in Australia escalated into a military deployment famously dubbed the 'Emu War.'",
+      context: "In 1932, Australian authorities confronted severe crop destruction caused by large flocks of emus. Moving beyond agricultural measures, the government authorized military intervention—creating a famous episode of satire and debate known as the Emu War.",
+      question: "How did a farm bird problem turn into a military operation that captured the world's attention?",
+      opening: "Wide shot of Australian farmland crossed by running emus, transitioning to a map pinpointing the agricultural region as the presenter introduces the paradox.",
+      treatment: "Anchors the story in 1932 with archival material and visual explainers tracing crop damage, military deployment, and the ensuing public ridicule.",
+      ending: "Returns to the open fields and birds as the map pulls back to Australia, closing on the irony behind the episode's famous name.",
       sequence: [
-        "Archival 1932 newspaper clippings satirizing the campaign.",
-        "Animated map of emu migration into Western Australia's wheatbelt.",
-        "Official military report statistics on Lewis guns and ammunition expended.",
-        "Closing highlighting practical exclusion fencing and Depression-era rural hardship."
+        "Farmland and emu opening with presenter question.",
+        "Map of Australia (1932) and agricultural crisis overview.",
+        "Visual shift to military intervention and public debate.",
+        "Wide natural landscape closing."
       ]
     }
   },
@@ -245,36 +244,36 @@ window.EPISODES_DATA = [
     region: "arab",
     ar: {
       title: "السلطان الذي حارب القهوة!",
-      subtitle: "مراد الرابع",
-      era: "الدولة العثمانية · إسطنبول 1633م",
-      excerpt: "حين أصبحت المقاهي أخطر من ساحات القتال في نظر القصر، فُرض حظر صارم على القهوة والتبغ، لكنه لم يكن حربًا على مشروب بقدر ما كان صراعًا على الفضاء العام.",
-      context: "في عام 1633م، وبعد حريق هائل دمّر أحياء واسعة في إسطنبول، أصدر السلطان العثماني مراد الرابع أوامر صارمة بإغلاق المقاهي وحظر التبغ والقهوة، وفرض عقوبات شديدة على المخالفين. وتُجمع المصادر التاريخية — ومن بينها كتابات المؤرخين العثمانيين والرحالة المعاصرين — على أن الدافع لم يكن مجرد خشية من الحرائق، بل القلق السياسي العميق من تحوّل المقاهي إلى مراكز للنقاش السياسي وتجمع الانكشارية وتداول الأخبار والشائعات خارج رقابة السلطان. كما تشير الروايات التاريخية إلى تجوله متنكرًا في شوارع إسطنبول لمراقبة تنفيذ أوامره، مع تفاوت المصادر في تفاصيل بعض الوقائع المروية حول ذلك.",
-      question: "لماذا خاف سلطان عثماني قوي من فنجان قهوة ومجلس مقهى أكثر مما خاف من خصومه السياسيين؟",
-      opening: "لقطة سينمائية لدخان فنجان قهوة تركية في إضاءة دافئة يتلاشى فجأة إلى ظلام شوارع إسطنبول الليلية في القرن السابع عشر.",
-      treatment: "منمنمات ولوحات استشراقية وتاريخية لمقاهي إسطنبول العثمانية، مع خريطة متحركة لانتشار القهوة من اليمن والحجاز إلى القاهرة وإسطنبول، وتمييز واضح بين المراسيم السياسية الموثقة والقصص الشعبية حول تجول السلطان متنكرًا.",
-      ending: "تكشف الحلقة كيف عادت المقاهي للانتشار فور وفاة مراد الرابع عام 1640م، لتثبت أن القهوة كانت أول «شبكة تواصل اجتماعي» حقيقية في المدن الكبرى.",
+      subtitle: "مراد الرابع.. عندما أصبحت المقاهي أماكن غير مرغوبة من الحاكم",
+      era: "الدولة العثمانية",
+      excerpt: "في العصر العثماني تحولت المقاهي إلى مساحات لتبادل الأخبار والآراء، وارتبط عهد السلطان مراد الرابع بسياسات صارمة تجاه التجمعات وتداول القهوة والتبغ.",
+      context: "في العصر العثماني، لم تكن المقاهي مجرد أماكن لشرب القهوة، بل تحولت إلى مساحات يجتمع فيها الناس ويتبادلون الأخبار والآراء. وفي عهد السلطان مراد الرابع، ارتبطت السلطة بسياسات صارمة تجاه بعض التجمعات العامة، وتداول القهوة والتبغ. تعود الحلقة إلى تاريخ المقاهي في الدولة العثمانية، وتكشف لماذا أثارت هذه الأماكن قلق بعض الحكام، وكيف ارتبطت القهوة بالحياة الاجتماعية والسياسية.",
+      question: "كيف أصبح فنجان القهوة ومكان تقديمه جزءًا من حسابات السلطة؟",
+      opening: "صوت طحن حبوب القهوة وصبها في فنجان، ثم تتحول اللقطة إلى مقهى عثماني تتعالى فيه همسات الأحاديث. يظهر المقدم بجوار طاولة عليها فنجان قهوة، ويسأل كيف أصبح هذا المكان والفنجان موضع قلق السلطة.",
+      treatment: "ينتقل المقدم إلى العصر العثماني عبر خريطة ولوحات تاريخية للمقاهي. يبدأ السرد بوظيفة المقهى الاجتماعية بوصفه مكانًا لتبادل الأخبار والآراء، ثم يعرض السياسات الصارمة المرتبطة بعهد السلطان مراد الرابع تجاه بعض التجمعات العامة وتداول القهوة والتبغ. تُستخدم إعادة تصور بصري للمقهى مع إبراز العلاقة بين المكان والحياة الاجتماعية والسياسية.",
+      ending: "لقطة ثابتة لفنجان على طاولة مقهى خالٍ، ثم يُسمع صوت حركة المدينة من بعيد. يختتم المقدم بالتساؤل عن اللحظة التي يتحول فيها مكان اجتماعي بسيط إلى جزء من حسابات السلطة.",
       sequence: [
-        "لقطة سينمائية لفنجان قهوة يربط بين المتعة اليومية والخطر السياسي قديمًا.",
-        "خريطة متحركة لطريق القهوة من اليمن إلى القاهرة وإسطنبول.",
-        "منمنمات تاريخية لمقاهي القرن السابع عشر وشرح دورها في الرأي العام والانكشارية.",
-        "ختام يوضح عودة المقاهي بعد 1640م ومكانتها في الثقافة المدنية."
+        "إعداد القهوة وصوتها وسؤال المقدم.",
+        "خريطة الدولة العثمانية وإعادة تصور للمقهى وتجمع رواده.",
+        "تقديم سياسات عهد مراد الرابع وربط القهوة بالتفاعل الاجتماعي والسياسي.",
+        "نهاية على الفنجان وطاولة المقهى الخالي."
       ]
     },
     en: {
       title: "The Sultan Who Waged War on Coffee!",
-      subtitle: "Murad IV",
-      era: "Ottoman Empire · Istanbul 1633 CE",
-      excerpt: "When coffeehouses grew more threatening to the palace than battlefields, coffee and tobacco were strictly banned—not over a beverage, but over the public square.",
-      context: "In 1633, following a devastating fire in Istanbul, Ottoman Sultan Murad IV ordered coffeehouses closed and imposed harsh bans on tobacco and coffee. Ottoman chroniclers and contemporary travelers agree the crackdown was driven not merely by fire safety, but by political anxiety: coffeehouses had evolved into hubs of political debate, Janissary gatherings, and rumor beyond palace oversight. While historical narratives recount the sultan patrolling Istanbul in disguise to enforce the ban, historians note variations across accounts regarding specific anecdotes.",
-      question: "Why did one of the most formidable Ottoman sultans fear a cup of coffee and a neighborhood café?",
-      opening: "A cinematic close-up of rising steam from a cup of Ottoman coffee dissolving into the shadowed night streets of 17th-century Istanbul.",
-      treatment: "Ottoman miniatures and historical engravings of Istanbul coffeehouses, an animated map tracing coffee's journey from Yemen and the Hejaz to Cairo and Istanbul, and clear separation of verified edicts from popular folklore.",
-      ending: "Shows how coffeehouses swiftly reopened after Murad IV's death in 1640, proving they functioned as the early modern city's original social network.",
+      subtitle: "Murad IV… When Coffeehouses Fell Out of Royal Favor",
+      era: "Ottoman Empire",
+      excerpt: "Ottoman coffeehouses evolved into hubs for news and opinion, prompting strict policies toward gatherings, coffee, and tobacco under Sultan Murad IV.",
+      context: "In the Ottoman era, coffeehouses were far more than places to drink coffee—they became vibrant public spaces for exchanging news and political opinion. Under Sultan Murad IV, authorities imposed strict measures against public gatherings, coffee, and tobacco.",
+      question: "How did a cup of coffee and the place it was served become part of the calculations of political power?",
+      opening: "The sound of grinding beans and pouring coffee transitions into a bustling Ottoman coffeehouse; the presenter stands beside a cup asking why it alarmed the ruler.",
+      treatment: "Maps the Ottoman Empire with historical paintings and careful visual reconstructions illustrating the coffeehouse's social role and Murad IV's strict policies.",
+      ending: "A still shot of a coffee cup on an empty table with distant city sounds, asking when a simple social space becomes a political concern.",
       sequence: [
-        "Cinematic coffee cup opening linking an everyday drink to imperial politics.",
-        "Animated map of coffee's route from Yemen through Cairo to Istanbul.",
-        "Historical miniatures illustrating 17th-century coffeehouses as public forums.",
-        "Closing on the rapid return of coffeehouses after 1640."
+        "Coffee preparation soundscape and presenter question.",
+        "Ottoman map and visual reconstruction of coffeehouse gatherings.",
+        "Murad IV's policies linking coffee to civic and political life.",
+        "Closing shot on the solitary cup."
       ]
     }
   },
@@ -284,36 +283,36 @@ window.EPISODES_DATA = [
     region: "europe",
     ar: {
       title: "قانون يفرض القبعة على الرجال!",
-      subtitle: "إنجلترا في القرن السادس عشر",
-      era: "إنجلترا التيودورية · 1571م",
-      excerpt: "قانون برلماني إنجليزي ألزم كل رجل وفتى فوق سن السادسة بارتداء قبعة صوفية إنجليزية أيام الأحد والأعياد تحت طائلة الغرامة المالية.",
-      context: "في عهد الملكة إليزابيث الأولى عام 1571م، أصدر البرلمان الإنجليزي «قانون القبعات الصوفية» (Cappers Act) الذي ألزم جميع الذكور فوق سن السادسة — باستثناء النبلاء وبعض الفئات المحددة — بارتداء قبعة صوفية مصنوعة داخل إنجلترا كل يوم أحد وفي الأعياد الرسمية، مع فرض غرامة قدرها ثلاثة شلنات وأربعة بنسات عن كل يوم مخالفة. لم يكن القانون مسألة ذوق أو أناقة، بل سياسة حماية اقتصادية مباشرة لإنقاذ صناعة الصوف الإنجليزية التي كانت عماد الاقتصاد المحلي من منافسة الأقمشة والقبعات المستوردة.",
-      question: "كيف يمكن لقانون يبدو ساخرًا حول ما تضعه على رأسك أن يكون في الحقيقة خطة إنقاذ اقتصادي وطنية؟",
-      opening: "لقطة لقبعة صوفية تيودورية (قبعة مسطحة) موضوعة على طاولة الاستوديو بجوار نسخة من نص القانون البرلماني لعام 1571م.",
-      treatment: "لوحات وبورتريهات من عصر إليزابيث الأولى، وموشن جرافيك يشرح خريطة تجارة الصوف الإنجليزية ونص القانون والفئات المستثناة منه، مع توضيح كيف أُلغي القانون عام 1597م.",
-      ending: "تربط الحلقة بين «قانون القبعة الصوفية» وسياسات حماية الصناعة المحلية الحديثة، لتكشف أن التاريخ الاقتصادي يتخفى أحيانًا في أكثر القوانين غرابة.",
+      subtitle: "إنجلترا في القرن السادس عشر.. عندما تدخلت الدولة في الملابس",
+      era: "إنجلترا · 1571م",
+      excerpt: "في عام 1571، صدر في إنجلترا قانون ألزم فئات من الرجال بارتداء قبعات صوفية في أيام معينة لدعم صناعة الصوف المحلية.",
+      context: "في عام 1571، صدر في إنجلترا قانون ألزم فئات من الرجال بارتداء قبعات صوفية في أيام معينة، في محاولة لدعم صناعة الصوف المحلية. تكشف الحلقة كيف استخدمت الدولة التشريعات للتأثير في سلوك المستهلكين، وتحويل الملابس من اختيار شخصي إلى وسيلة لدعم الاقتصاد المحلي. وتعود إلى ظروف الصناعة والتجارة في إنجلترا خلال تلك الفترة، لتكتشف كيف يمكن لقانون بسيط يتعلق بالملابس أن يعكس سياسة اقتصادية كاملة.",
+      question: "هل يمكن أن يصبح ارتداء قبعة واجبًا قانونيًا من أجل إنقاذ صناعة وطنية؟",
+      opening: "قبعة صوفية موضوعة في منتصف خلفية داكنة، ثم تظهر حولها كلمات: قانون، صناعة، تجارة. يرفع المقدم القبعة أو يشير إليها ويسأل كيف تحولت قطعة ملابس إلى التزام قانوني.",
+      treatment: "تبدأ الحكاية بإنجلترا في القرن السادس عشر، ثم يظهر عام 1571 على خط زمني. يشرح المقدم القانون الذي ألزم فئات من الرجال بارتداء قبعات صوفية في أيام معينة، وتوضح رسوم مبسطة العلاقة بين التشريع ودعم صناعة الصوف المحلية. تتسع الصورة إلى ظروف الصناعة والتجارة، مع إبراز انتقال الملابس من اختيار شخصي إلى أداة سياسة اقتصادية.",
+      ending: "تعود الكاميرا إلى القبعة في بداية الحلقة، وتظهر خلفها صورة نسيج أو ورشة صوفية. ينهي المقدم بسؤال يربط بين المظهر الشخصي والاقتصاد الوطني.",
       sequence: [
-        "لقطة مقربة للقبعة الصوفية الإنجليزية مع نص قانون عام 1571م.",
-        "لوحات أرشيفية للشارع الإنجليزي في العصر الإليزابيثي.",
-        "إنفوجرافيك يوضح قيمة الغرامة وأسباب أزمة صناعة الصوف المحلية.",
-        "ختام يربط القانون بمفهوم الحمائية الاقتصادية وإلغائه عام 1597م."
+        "قبعة كعنصر بصري رئيسي وسؤال افتتاحي.",
+        "خريطة إنجلترا وعام 1571 وشرح القانون والفئات المعنية.",
+        "رسوم توضح دعم صناعة الصوف وسياق الصناعة والتجارة.",
+        "خاتمة تعود إلى القبعة وورشة النسيج."
       ]
     },
     en: {
       title: "A Law Forcing Men to Wear Hats!",
-      subtitle: "16th-Century England",
-      era: "Tudor England · 1571 CE",
-      excerpt: "An act of the English Parliament requiring every man and boy over age six to wear an English-made woollen cap on Sundays and holidays—or pay a fine.",
-      context: "In 1571 under Queen Elizabeth I, the English Parliament passed the Cappers Act, mandating that all males over the age of six—exempting nobles and certain officials—wear a domestically produced woollen cap on Sundays and holy days, under penalty of a 3s 4d fine per day. Rather than a fashion decree, it was a deliberate protectionist economic measure designed to rescue England's vital wool-making industry from foreign textile competition.",
-      question: "How could a seemingly bizarre mandate about headwear actually serve as a national economic stimulus plan?",
-      opening: "A Tudor flat woollen cap resting on the studio side table beside a reproduction of the 1571 parliamentary statute.",
-      treatment: "Elizabethan portraits and woodcuts, motion graphics mapping England's wool trade, the exact fine structure and exemptions, and the statute's eventual repeal in 1597.",
-      ending: "Connects the 1571 woollen cap statute to modern industrial protectionism, showing how economic policy often hides behind history's strangest laws.",
+      subtitle: "16th-Century England… When the State Regulated Clothing",
+      era: "England · 1571",
+      excerpt: "In 1571, England passed a law requiring groups of men to wear woollen caps on designated days to bolster the domestic wool industry.",
+      context: "In 1571, England enacted legislation obligating groups of men to wear woollen caps on certain days to protect local wool production—turning personal attire into an instrument of national economic policy.",
+      question: "Could wearing a hat become a legal obligation just to rescue a domestic industry?",
+      opening: "A woollen cap lit against a dark backdrop surrounded by the words Law, Industry, Trade; the presenter asks how an item of clothing became mandatory by statute.",
+      treatment: "Sets the 1571 timeline in Tudor England with clean infographics connecting the law to domestic wool production and trade conditions.",
+      ending: "Returns to the cap backed by woven wool imagery, linking personal dress to national economics.",
       sequence: [
-        "Studio close-up of a Tudor woollen cap paired with the 1571 statute text.",
-        "Archival Elizabethan engravings of English market towns.",
-        "Infographic detailing the fine and the domestic wool industry crisis.",
-        "Closing linking the act to modern trade protectionism and its 1597 repeal."
+        "Woollen cap centerpiece and opening question.",
+        "Map of England (1571) and breakdown of the statute.",
+        "Infographics linking headwear mandates to wool trade protection.",
+        "Closing shot on the cap and textile heritage."
       ]
     }
   },
@@ -323,36 +322,36 @@ window.EPISODES_DATA = [
     region: "europe",
     ar: {
       title: "وباء الرقص!",
-      subtitle: "ستراسبورغ 1518",
-      era: "الإمبراطورية الرومانية المقدسة · يوليو 1518م",
-      excerpt: "امرأة بدأت بالرقص في شارع بستراسبورغ بلا موسيقى، وخلال أسابيع انضم إليها المئات في ظاهرة موثقة لا يزال المؤرخون والعلماء يختلفون في تفسيرها.",
-      context: "في يوليو عام 1518م، بدأت امرأة تُعرف في السجلات باسم فراو تروفيا بالرقص المتواصل في شوارع مدينة ستراسبورغ دون موسيقى أو احتفال، وسرعان ما تبعها عشرات ثم مئات الأشخاص خلال أسابيع قليلة. وتشير وثائق مجلس المدينة والخطب المعاصرة إلى أن السلطات شجعت في البداية إقامة منصة وموسيقى اعتقادًا بأن الرقص سيُخرج «الدم الحار»، قبل أن يتفاقم الوضع فتقرر منع الموسيقى وإرسال المصابين إلى مزار ديني. ورغم انتشار روايات لاحقة تتحدث عن وفيات كبيرة، يؤكد مؤرخون معاصرون أن عدد الوفيات غير موثق بدقة، كما يختلف الباحثون بين فرضية التسمم بفطر الإرغوت في خبز الجاودار وفرضية الهستيريا الجماعية الناتجة عن المجاعة والأوبئة والضغط النفسي الشديد.",
-      question: "هل كان وباء الرقص مرضًا جسديًا ناتجًا عن غذاء ملوث، أم انفجارًا نفسيًا جماعيًا لمجتمع سحقته المجاعة واليأس؟",
-      opening: "صوت خطوات متسارعة على حجارة شارع أوروبي قديم بلا موسيقى، تتداخل مع نقوش خشبية تاريخية من القرن السادس عشر.",
-      treatment: "عرض وثائق أرشيف مدينة ستراسبورغ ونقوش تاريخية مصاحبة، مع تقسيم بصري واضح يعرض الفرضيتين العلميتين الرئيسيتين (فطر الإرغوت مقابل الاضطراب النفسي الجماعي) دون الجزم القاطع بواحدة منها.",
-      ending: "تؤكد الحلقة أن بعض ألغاز التاريخ تبقى مفتوحة علميًا، وأن فهم الظاهرة يتطلب النظر إلى قسوة الحياة والمجاعات في أوروبا عام 1518م.",
+      subtitle: "ستراسبورغ 1518.. عندما تحول الرقص إلى ظاهرة جماعية محيرة",
+      era: "ستراسبورغ · 1518م",
+      excerpt: "شهدت ستراسبورغ عام 1518 واقعة غير عادية عُرفت باسم وباء الرقص، حيث انخرط أشخاص في الرقص بصورة متواصلة وسط تفسيرات تاريخية متعددة.",
+      context: "في مدينة ستراسبورغ الأوروبية، شهد عام 1518 واقعة غير عادية عُرفت باسم وباء الرقص، حيث انخرط أشخاص في الرقص بصورة متواصلة، وأثارت الظاهرة قلق المجتمع والسلطات. تعود الحلقة إلى الروايات التاريخية التي وثقت الحادثة، وتحاول فهم ما حدث بالفعل، والتفسيرات المختلفة التي قدمها الباحثون والمؤرخون لهذه الظاهرة. وتستكشف كيف يمكن للظروف الاجتماعية والنفسية والبيئية أن تلعب دورًا في نشوء ظواهر جماعية يصعب تفسيرها بصورة قاطعة.",
+      question: "ما الذي جعل مدينة أوروبية تعيش واحدة من أغرب الظواهر الجماعية في التاريخ؟",
+      opening: "يبدأ المشهد بساحة أوروبية قديمة شبه خالية، ثم يظهر شخص يتحرك بإيقاع متكرر، وتتسع الصورة تدريجيًا إلى مجموعة من الظلال المتحركة. يوقف المقدم الإيقاع ويسأل عن واقعة ستراسبورغ عام 1518.",
+      treatment: "تقدم خريطة المدينة والتاريخ، ثم يعاد بناء أجواء الحادثة بصريًا دون ادعاء تصوير ما لم يُسجل. يستند المقدم إلى الروايات التاريخية التي وثقت الواقعة، ويعرض التفسيرات المختلفة التي قدمها الباحثون والمؤرخون. تظهر على الشاشة مسارات تفسيرية متوازية، ثم يناقش السرد دور الظروف الاجتماعية والنفسية والبيئية، مع التأكيد على أن الظاهرة يصعب تفسيرها بصورة قاطعة.",
+      ending: "يتوقف الإيقاع تدريجيًا وتخلو الساحة من الحركة، بينما يبقى السؤال مفتوحًا على الشاشة. ينهي المقدم بالتأكيد على تعدد التفسيرات وعدم وجود تفسير قاطع.",
       sequence: [
-        "افتتاحية سمعية وبصرية لخطوات رقص متواصلة فوق نقوش ستراسبورغ التاريخية.",
-        "خط زمني يوثق تطور الظاهرة بين يوليو وسبتمبر 1518م وقرارات مجلس المدينة.",
-        "مقارنة بصرية موضوعية بين فرضية الإرغوت وفرضية الهستيريا الجماعية.",
-        "ختام يبرز أثر المجاعة والضغط النفسي الجماعي في فهم أحداث الماضي."
+        "ساحة تاريخية وإيقاع حركة وسؤال المقدم.",
+        "خريطة ستراسبورغ وعام 1518 وإعادة تصور حذرة للظاهرة.",
+        "عرض الروايات والتفسيرات المتعددة وإبراز العوامل المحتملة.",
+        "نهاية مفتوحة تحترم عدم الحسم."
       ]
     },
     en: {
       title: "The Dancing Plague!",
-      subtitle: "Strasbourg 1518",
-      era: "Holy Roman Empire · July 1518",
-      excerpt: "One woman began dancing silently in a Strasbourg street; within weeks, hundreds joined her in a documented phenomenon whose exact cause historians still debate.",
-      context: "In July 1518, a woman recorded as Frau Troffea began dancing relentlessly in the streets of Strasbourg without music. Within weeks, dozens and then hundreds joined in. City council records and contemporary chronicles show authorities initially hired musicians believing sufferers needed to 'dance it out,' before reversing course, banning music, and sending dancers to a shrine. While later accounts claimed high death tolls, modern historians note fatalities are not reliably verified, and scholars remain divided between ergot fungal poisoning in rye bread and mass psychogenic illness triggered by extreme famine, disease, and despair.",
-      question: "Was the Dancing Plague a toxic food-borne affliction, or a collective psychological rupture in a city pushed to the brink by famine?",
-      opening: "The haunting sound of rapid footsteps on cobblestones with zero music, layered over 16th-century European woodcuts.",
-      treatment: "Examines Strasbourg municipal archives and period engravings, using a balanced split-screen graphic to present the two leading scholarly hypotheses (ergotism vs. mass psychogenic illness) without overstating certainty.",
-      ending: "Underscores that honest historical storytelling acknowledges unanswered mysteries—and situates the episode within the severe famine and trauma of 1518.",
+      subtitle: "Strasbourg 1518… When Dancing Became a Baffling Mass Phenomenon",
+      era: "Strasbourg · 1518",
+      excerpt: "In 1518, Strasbourg witnessed the 'Dancing Plague,' an extraordinary collective event still examined through competing historical explanations.",
+      context: "In 1518, Strasbourg experienced a startling phenomenon known as the Dancing Plague, as residents danced relentlessly and alarmed authorities. The episode examines historical records alongside competing scholarly explanations—social, psychological, and environmental—without forcing a single conclusive answer.",
+      question: "What drove an entire European city into one of history's strangest collective phenomena?",
+      opening: "A quiet historic European square where a single rhythmic figure expands into moving silhouettes before the presenter halts the rhythm to ask about Strasbourg 1518.",
+      treatment: "Maps Strasbourg in 1518 with careful atmospheric reconstructions and parallel on-screen explanatory tracks highlighting why scholars remain divided.",
+      ending: "The rhythm fades and the square empties, leaving the question open in respect for unresolved historical debate.",
       sequence: [
-        "Audio-visual opening of silent rhythmic footsteps over 16th-century engravings.",
-        "Timeline tracking July–September 1518 and Strasbourg council decrees.",
-        "Balanced visual comparison of the ergotism and mass psychogenic hypotheses.",
-        "Closing reflecting on famine, collective stress, and open historical questions."
+        "Historic square rhythm and presenter hook.",
+        "Map of Strasbourg (1518) and careful visual reconstruction.",
+        "Parallel presentation of scholarly hypotheses and context.",
+        "Open-ended closing honoring historical uncertainty."
       ]
     }
   },
@@ -362,36 +361,36 @@ window.EPISODES_DATA = [
     region: "europe",
     ar: {
       title: "الرائحة التي أجبرت البرلمان على التحرك!",
-      subtitle: "لندن 1858",
-      era: "لندن الفيكتورية · صيف 1858م",
-      excerpt: "صيف شديد الحرارة حوّل نهر التايمز إلى كارثة صحية ذات رائحة خانقة تسللت إلى قاعات البرلمان البريطاني فأقرت في 18 يومًا ما عجزت عنه لسنوات.",
-      context: "في صيف عام 1858م، ضربت لندن موجة حر استثنائية فاقمت التلوث الكارثي في نهر التايمز الذي كانت تصب فيه مخلفات المدينة ومصانعها. عُرفت الأزمة باسم «النتانة الكبرى» (The Great Stink)، وتصاعدت الرائحة الخانقة حتى اضطر البرلمان البريطاني إلى غمر ستائر نوافذه بكلوريد الجير، وهدد النواب بنقل جلساتهم خارج ويستمنستر. ورغم أن النظريات الطبية السائدة آنذاك اعتقدت خطأً أن الرائحة نفسها (الميازما) هي سبب الكوليرا، فإن الأزمة دفعت البرلمان لإقرار قانون تمويل مشروع الصرف الصحي العملاق للمهندس جوزيف بازالغيت خلال 18 يومًا فقط.",
-      question: "لماذا لم يتحرك البرلمان أمام آلاف الوفيات بالكوليرا لسنوات، ثم تحرك فورًا حين وصلت الرائحة إلى نوافذه؟",
-      opening: "رسوم كاريكاتورية أصلية من مجلة «بانش» عام 1858م تصوّر نهر التايمز كشبح مخيف، مع خريطة لندن الفيكتورية ومبنى البرلمان المطل على النهر.",
-      treatment: "دمج صور ورسوم فيكتورية أصلية مع خرائط هندسية متحركة لشبكة الأنفاق والضفاف التي صممها بازالغيت، مع توضيح الفارق العلمي بين نظرية «الميازما» الخاطئة واكتشاف جون سنو الحقيقي لانتقال الكوليرا عبر المياه.",
-      ending: "تكشف الحلقة أن شبكة بازالغيت أنقذت لندن من أوبئة الكوليرا وما زال جزء كبير منها يعمل حتى اليوم — لتتحول أزمة كريهة إلى تحول حضري تاريخي.",
+      subtitle: "لندن 1858.. عندما تحولت رائحة النهر إلى أزمة سياسية",
+      era: "لندن · صيف 1858م",
+      excerpt: "في صيف عام 1858، واجهت لندن أزمة بيئية وصحية عُرفت باسم «الرائحة الكبرى» نتيجة تلوث نهر التايمز، فدفعت البرلمان لتطوير البنية التحتية للصرف الصحي.",
+      context: "في صيف عام 1858، واجهت العاصمة البريطانية أزمة بيئية وصحية عُرفت باسم «الرائحة الكبرى»، نتيجة تلوث نهر التايمز بمخلفات الصرف الصحي. لم تعد الأزمة مجرد مشكلة تتعلق بالنظافة، بل تحولت إلى قضية عامة دفعت السلطات والبرلمان إلى الاهتمام بتطوير البنية التحتية للصرف الصحي. تستعرض الحلقة كيف وصلت لندن إلى هذه الأزمة، ولماذا عجزت المدينة عن التعامل مع المشكلة لفترة طويلة، وكيف ساهمت الأزمة في تسريع مشروع تطوير شبكة الصرف الصحي.",
+      question: "كيف تحولت أزمة رائحة في مدينة كبرى إلى نقطة فاصلة في تاريخها العمراني والصحي؟",
+      opening: "لقطة لنهر التايمز في لندن، تبدو هادئة في البداية، ثم تتغير المعالجة البصرية إلى ضباب بصري داكن مع ظهور عنوان «الرائحة الكبرى». يظهر المقدم على ضفة النهر أو أمام صورة أرشيفية للمدينة، ويطرح السؤال عن الأزمة التي وصلت إلى البرلمان.",
+      treatment: "يعود المقدم إلى صيف عام 1858 عبر خريطة لندن وصور المدينة والنهر. يشرح تلوث التايمز بمخلفات الصرف الصحي، ثم ينتقل من أثر الأزمة البيئي والصحي إلى تحولها لقضية عامة دفعت السلطات والبرلمان إلى الاهتمام بتطوير البنية التحتية للصرف الصحي. تستخدم رسوم توضيحية لمسار النهر وشبكة الصرف، مع خط زمني يوضح تطور الأزمة وتسريع المشروع.",
+      ending: "تنتقل الصورة من النهر في صورته التاريخية إلى مشهد بصري لشبكة الصرف والبنية التحتية، ثم تعود إلى المقدم. يختتم بأن أزمة بدت مرتبطة بالرائحة والنظافة أصبحت نقطة تحول في تاريخ المدينة العمراني والصحي.",
       sequence: [
-        "رسوم مجلة بانش (1858) التي سخرت من «الأب تايمز» وتلوثه.",
-        "خريطة موقع البرلمان البريطاني على ضفاف النهر وموجة الحر الصيفية.",
-        "رسوم هندسية متحركة لشبكة الصرف الصحي التي صممها جوزيف بازالغيت.",
-        "ختام يربط بين التخطيط الحضري الحديث وهزيمة الكوليرا في لندن."
+        "النهر وعنوان الأزمة وسؤال المقدم.",
+        "خريطة لندن وصيف 1858 وشرح التلوث ومخلفاته.",
+        "تصاعد الأزمة إلى البرلمان ورسوم شبكة الصرف ومشروع تطويرها.",
+        "خاتمة تربط الأزمة بالتحول العمراني والصحي."
       ]
     },
     en: {
       title: "The Smell That Forced Parliament to Act!",
-      subtitle: "London 1858",
-      era: "Victorian London · Summer 1858",
-      excerpt: "A scorching summer turned the River Thames into an overpowering stench that seeped into Parliament—passing in 18 days a reform stalled for years.",
-      context: "During the exceptionally hot summer of 1858, severe sewage pollution in the River Thames produced 'The Great Stink.' The stench became so unbearable at the riverside Palace of Westminster that Parliament soaked curtains in chloride of lime and debated relocating. Although prevailing medical belief wrongly blamed foul air ('miasma') rather than waterborne bacteria for cholera, the crisis pushed Parliament to pass legislation within just 18 days funding engineer Joseph Bazalgette's monumental sewer network.",
-      question: "Why did years of deadly cholera outbreaks fail to move Parliament—until the stench reached its own windows?",
-      opening: "Original 1858 Punch magazine cartoons portraying 'Father Thames' as a grim specter, paired with a map of Victorian London and Westminster.",
-      treatment: "Combines Victorian archival engravings with animated engineering blueprints of Bazalgette's intercepting sewers and embankments, distinguishing the flawed miasma theory from John Snow's waterborne cholera discovery.",
-      ending: "Highlights how Bazalgette's visionary infrastructure ended London's cholera epidemics and remains largely in use today—turning a foul crisis into an urban triumph.",
+      subtitle: "London 1858… When a River's Stench Became a Political Crisis",
+      era: "London · Summer 1858",
+      excerpt: "In the summer of 1858, severe pollution in the Thames created 'The Great Stink,' compelling Parliament to accelerate London's modern sewer infrastructure.",
+      context: "During the summer of 1858, sewage pollution in the River Thames triggered 'The Great Stink'—transforming an urban sanitation problem into a public crisis that forced Parliament to prioritize modern sewer infrastructure.",
+      question: "How did a foul odor in a major capital become a turning point in its urban and public health history?",
+      opening: "A calm shot of the Thames darkening into atmospheric haze under the title 'The Great Stink,' as the presenter asks how the crisis reached Parliament.",
+      treatment: "Maps summer 1858 London with archival visuals and animated sewer diagrams tracing the escalation from river pollution to parliamentary action.",
+      ending: "Shifts from the historic river to modern sewer infrastructure, highlighting how a crisis of odor transformed urban public health.",
       sequence: [
-        "Original 1858 Punch satirical illustrations of the polluted Thames.",
-        "Animated map linking the Thames heatwave directly to Westminster.",
-        "Engineering motion graphics of Joseph Bazalgette's underground sewer system.",
-        "Closing connecting the 1858 reform to modern urban public health."
+        "Thames opening, crisis title, and presenter question.",
+        "Map of London (Summer 1858) and pollution context.",
+        "Parliamentary escalation and sewer network graphics.",
+        "Closing connecting the crisis to urban transformation."
       ]
     }
   },
@@ -401,36 +400,36 @@ window.EPISODES_DATA = [
     region: "europe",
     ar: {
       title: "البابا الذي حاكم جثة!",
-      subtitle: "محاكمة الموتى",
-      era: "روما · يناير 897م",
-      excerpt: "في واحدة من أغرب المحاكمات في تاريخ أوروبا الوسيطة، استُخرجت جثة بابا سابق من قبره وأُلبست ثيابها الرسمية لتقف أمام محكمة كنسية صاخبة.",
-      context: "في يناير عام 897م، وفي خضم صراعات سياسية عنيفة بين العائلات الإيطالية المتنافسة على النفوذ في روما، أمر البابا ستيفن السادس باستخراج جثمان سلفه البابا فورموسوس بعد نحو تسعة أشهر من وفاته، وأُجلس الجثمان بالملابس البابوية في محاكمة عُرفت تاريخيًا بـ«مجمع الجثة» (Cadaver Synod). عُيّن شماس ليجيب نيابة عنه، وأُدين فورموسوس بمخالفة القوانين الكنسية فأُبطلت قراراته وأُلقي جثمانه في نهر التيبر. غير أن الحادثة أثارت سخطًا واسعًا في روما؛ فسُجن ستيفن السادس وقُتل خنقًا لاحقًا في العام نفسه، وألغى الباباوات اللاحقون أحكام تلك المحاكمة ومنعوا محاكمة الموتى رسميًا.",
-      question: "لماذا يصرّ خصوم سياسيون على محاكمة رجل مات بالفعل ولم يعد يملك سلطة؟",
-      opening: "لوحة تاريخية شهيرة لجان بول لورانس (1870م) تصوّر محاكمة الجثة، مع تنويه بصري واضح بأنها عمل فني لاحق يوثّق واقعة حدثت عام 897م.",
-      treatment: "قراءة في السجلات الكنسية للقرن التاسع وشرح خريطة الصراعات السياسية في إيطاليا آنذاك عبر رسوم بيانية للعلاقات بين البابوية والملوك المتنافسين، بأسلوب موضوعي رصين بعيد عن الإثارة الرخيصة.",
-      ending: "تكشف الحلقة أن المحاكمة لم تكن ضد جثمان بقدر ما كانت محاولة قانونية لإلغاء شرعية القرارات والتعيينات التي أصدرها البابا الراحل، وهو ما يكشف عمق الصراع على الشرعية.",
+      subtitle: "محاكمة الموتى.. عندما تحولت جثة إلى متهم أمام المحكمة",
+      era: "روما · 897م",
+      excerpt: "في روما عام 897، أُخرجت جثة البابا فورموسوس من قبرها وقُدمت للمحاكمة في واقعة عُرفت باسم «مجمع الجثة» أو «محاكمة الجثة».",
+      context: "هل يمكن أن يُحاكم إنسان بعد وفاته؟ وهل يمكن أن تتحول جثة إلى متهم يقف أمام محكمة؟ في واحدة من أغرب الوقائع التي شهدها التاريخ الأوروبي، جرت في روما محاكمة استثنائية لرجل مات بالفعل، عندما أُخرجت جثة البابا فورموسوس من قبرها، وقُدمت للمحاكمة في واقعة عُرفت باسم «مجمع الجثة» أو «محاكمة الجثة». تعود الحلقة إلى عام 897، لتكشف الظروف السياسية والدينية التي أحاطت بهذه الواقعة، والصراع الذي دفع البابا ستيفان السادس إلى محاكمة سلفه بعد وفاته، في مشهد يكشف كيف امتد الصراع على السلطة إلى ما وراء الموت.",
+      question: "كيف وصل الصراع على السلطة إلى محاكمة رجل بعد وفاته، وتقديم جثته أمام المحكمة؟",
+      opening: "تبدأ الحلقة بلقطة قريبة لقبر قديم في أجواء مظلمة، مع صوت خطوات بطيئة داخل قاعة حجرية، ثم تظهر شاشة سوداء وجملة: «ماذا لو أخبرناك أن هناك رجلًا مات… لكنه لم ينجُ من المحاكمة؟». ننتقل إلى المقدم داخل الاستوديو أمام شاشة تعرض قاعة دينية قديمة ليبدأ الحكاية، ثم تظهر عبارة «محاكمة الجثة – روما 897».",
+      treatment: "تعود الكاميرا إلى المقدم مع خريطة متحركة لروما في القرن التاسع الميلادي، وتقديم الشخصيتين الرئيسيتين: البابا فورموسوس والبابا ستيفان السادس، مع صور ورسوم تاريخية والخلفية السياسية والدينية للصراع. ثم ينتقل السرد إلى إعادة تصور بصري للمحكمة (دون تقديم المشاهد التمثيلية باعتبارها تسجيلًا حقيقيًا)، مع استعراض المخطوطات والحكم الصادر وما ترتب عليه من آثار.",
+      ending: "تعود الصورة إلى القبر القديم الذي بدأت منه الحلقة بينما تتحرك الكاميرا ببطء إلى الخلف ويقول المقدم: «قد تنتهي حياة الإنسان بالموت، لكن صراعات السلطة لا تعرف دائمًا حدودًا… ففي روما، لم تكن الوفاة كافية لإنهاء الخصومة، بل تحولت الجثة نفسها إلى طرف في واحدة من أغرب المحاكمات التي عرفها التاريخ».",
       sequence: [
-        "عرض لوحة جان بول لورانس مع بطاقة توضح تاريخها الفني مقارنة بحدث 897م.",
-        "خريطة سياسية لصراعات النفوذ في إيطاليا في أواخر القرن التاسع.",
-        "تسلسل زمني لأحداث المحاكمة وما تلاها من إبطال لأحكامها ومنع تكرارها.",
-        "ختام تحليلي حول الصراع على الشرعية القانونية والسياسية في العصور الوسطى."
+        "لقطة قريبة لقبر قديم وخطوات في قاعة حجرية مع العبارة الافتتاحية.",
+        "خريطة متحركة لروما في القرن التاسع وتقديم فورموسوس وستيفان السادس.",
+        "إعادة تصور بصري معلّمة لقاعة المحكمة والمخطوطات المتاحة.",
+        "العودة إلى القبر القديم مع الخاتمة السردية حول صراع السلطة."
       ]
     },
     en: {
       title: "The Pope Who Put a Corpse on Trial!",
-      subtitle: "The Cadaver Synod",
-      era: "Rome · January 897 CE",
-      excerpt: "In one of medieval Europe's most astonishing trials, a deceased pope was exhumed, dressed in papal vestments, and placed before a formal ecclesiastical court.",
-      context: "In January 897 CE, amid fierce political struggles among rival Italian factions vying for control of Rome, Pope Stephen VI ordered the exhumation of his predecessor, Pope Formosus, roughly nine months after his death. Dressed in papal robes, the corpse was tried at the 'Cadaver Synod' with a deacon appointed to speak for him. Found guilty of violating canon law, Formosus's acts were declared void and his body was cast into the Tiber. Public outrage swiftly followed: Stephen VI was imprisoned and strangled later that year, and subsequent popes annulled the synod's rulings and banned trials of the dead.",
-      question: "Why would political rivals go to the extreme length of prosecuting a man who was already dead?",
-      opening: "Jean-Paul Laurens's famous 1870 historical painting of the Cadaver Synod, explicitly captioned as a 19th-century artistic depiction of the 897 CE event.",
-      treatment: "Draws on 9th-century ecclesiastical records and animated faction diagrams mapping Italian power politics, keeping a serious analytical tone free of cheap sensationalism.",
-      ending: "Reveals that the target was not the corpse itself, but the legal legitimacy of Formosus's past appointments and decrees—a stark window into medieval struggles over authority.",
+      subtitle: "Trial of the Dead… When a Corpse Stood Accused in Court",
+      era: "Rome · 897 CE",
+      excerpt: "In 897 CE Rome, the body of Pope Formosus was exhumed and placed on trial by Pope Stephen VI in the infamous 'Cadaver Synod.'",
+      context: "Can a person be prosecuted after death? In 897 CE Rome, Pope Formosus's body was exhumed and tried in an extraordinary proceeding known as the Cadaver Synod. The episode explores the political and religious struggles that led Pope Stephen VI to put his deceased predecessor on trial.",
+      question: "How did a struggle for power go so far as to prosecute a man after his death?",
+      opening: "A close-up of an ancient tomb with echoing footsteps in a stone hall, cutting to black with the line: 'What if a man died… yet did not escape trial?' before introducing 'The Cadaver Synod – Rome 897.'",
+      treatment: "Maps 9th-century Rome, introduces Popes Formosus and Stephen VI, and uses clearly labeled visual reconstructions alongside archival materials to trace the trial and its fallout.",
+      ending: "Pulls slowly back from the ancient tomb as the presenter notes that in Rome, even death could not end the rivalry for power.",
       sequence: [
-        "Laurens's 1870 painting clearly labeled as a later artistic interpretation of 897 CE.",
-        "Political map of rival Italian factions in late 9th-century Rome.",
-        "Timeline of the synod, the backlash, and the formal annulment of its verdicts.",
-        "Analytical closing on legal legitimacy and political power."
+        "Ancient tomb close-up and opening dramatic hook.",
+        "Animated map of 9th-century Rome and key figures.",
+        "Clearly labeled visual reconstruction of the courtroom and records.",
+        "Slow pullback from the tomb with closing reflection."
       ]
     }
   },
@@ -440,36 +439,36 @@ window.EPISODES_DATA = [
     region: "arab",
     ar: {
       title: "الحرب التي انتهت قبل أن تبدأ!",
-      subtitle: "حرب زنجبار",
-      era: "سلطنة زنجبار · 27 أغسطس 1896م",
-      excerpt: "ساعة زمنية لم تكتمل؛ أقصر حرب مسجلة في التاريخ الحديث دارت بين البحرية البريطانية وقصر السلطان في زنجبار، وكشفت حقيقة التفاوت الاستعماري.",
-      context: "في 25 أغسطس 1896م، توفي سلطان زنجبار الموالي لبريطانيا، فتولى خالد بن برغش الحكم دون موافقة السلطات البريطانية التي كانت تفرض وصايتها بموجب معاهدة 1886م. وجّهت بريطانيا إنذارًا نهائيًا ينتهي في التاسعة صباح يوم 27 أغسطس. وعند انتهاء المهلة، فتحت السفن الحربية البريطانية الراسية في الميناء نيرانها على قصر بيت الحكم والسفينة السلطانية «غلاسكو». وتُجمع المصادر التاريخية على أن القتال توقف بعد نحو 38 إلى 45 دقيقة فقط — مع تفاوت طفيف بين السجلات في الدقيقة الدقيقة لإنزال العلم — مسفرًا عن تدمير القصر ومئات الضحايا في الجانب الزنجباري مقابل إصابة بحار بريطاني واحد.",
-      question: "لماذا تُعد حرب زنجبار أكثر من مجرد رقم قياسي في موسوعات الغرائب، وما الذي تقوله عن عصر الإمبراطوريات الاستعمارية؟",
-      opening: "عداد زمني تفاعلي يبدأ من 09:00 صباحًا ويتوقف عند 09:38؛ مع صور أرشيفية حقيقية لقصر بيت العجائب وميناء زنجبار عام 1896م.",
-      treatment: "خريطة تكتيكية متحركة لميناء زنجبار وتمركز السفن الحربية البريطانية مقابل القصر، مع صور أرشيفية موثقة من عام 1896م وتنويه دقيق لتفاوت الروايات بين 38 و45 دقيقة.",
-      ending: "تنقل الحلقة القصة من طرافة الرقم القياسي إلى بعدها الإنساني والسياسي بوصفها شاهدًا صارخًا على اختلال موازين القوة في ذروة الاستعمار الأوروبي في شرق أفريقيا.",
+      subtitle: "حرب زنجبار.. أقصر حرب في التاريخ",
+      era: "زنجبار · 1896م",
+      excerpt: "في عام 1896، شهدت زنجبار مواجهة عسكرية استثنائية مع بريطانيا انتهت خلال نحو 38 إلى 45 دقيقة لتُعرف بأقصر حرب في التاريخ.",
+      context: "هل يمكن أن تبدأ حرب بين دولتين وتنتهي خلال أقل من ساعة؟ في عام 1896، شهدت زنجبار مواجهة عسكرية استثنائية مع بريطانيا، أصبحت واحدة من أشهر الحروب القصيرة في التاريخ، بعدما انتهت المواجهة خلال فترة زمنية قصيرة للغاية، عُرفت بعدها باسم «حرب زنجبار». تعود الحلقة إلى الظروف السياسية التي سبقت الحرب، والصراع حول تولي الحكم في زنجبار، والموقف البريطاني من الأزمة، وكيف تحولت خلافات السلطة إلى مواجهة انتهت بسرعة غير معتادة.",
+      question: "كيف يمكن أن تبدأ حرب بين طرفين، ثم تنتهي قبل أن يعتاد العالم على خبر اندلاعها؟",
+      opening: "تبدأ الحلقة بصورة ساعة حائط قديمة وعقاربها تتحرك بسرعة مع صوت دقات متسارعة، ثم تظهر عبارة: «حرب… انتهت في أقل من ساعة!». ننتقل إلى المقدم أمام خريطة شرق أفريقيا والمحيط الهندي ليطرح مفارقة عام 1896 وتظهر خريطة زنجبار.",
+      treatment: "تعود الحكاية إلى زنجبار في أواخر القرن التاسع عشر بخريطة متحركة وصور تاريخية لمبانيها وشوارعها ورسوم توضيحية للقصر ومحيطه. يقدم المقدم خلفية أزمة انتقال السلطة والنفوذ البريطاني، ثم يظهر عداد زمني بصري يوضح قصر المدة (نحو 38 إلى 45 دقيقة وفق التقديرات التاريخية المتداولة)، قبل الانتقال لما بعد الحرب وانعكاساتها على السلطة والنفوذ الاستعماري.",
+      ending: "تعود الكاميرا إلى الساعة التي ظهرت في بداية الحلقة وتتوقف عقاربها، ثم يظهر خط زمني قصير بعنوان «حرب زنجبار» ويقول المقدم: «هناك حروب غيّرت شكل العالم واستمرت سنوات طويلة… وهناك حرب دخلت التاريخ لأنها انتهت قبل أن يمر وقت كافٍ لتتحول إلى معركة طويلة. لكن قصر الحرب لا يعني أن آثارها كانت قصيرة».",
       sequence: [
-        "عداد زمني درامي من 09:00 إلى 09:38 فوق صور أرشيفية لزنجبار 1896م.",
-        "خريطة متحركة توضح موقع زنجبار الاستراتيجي وصراع النفوذ الاستعماري.",
-        "مقارنة بصرية موثقة لتوازن القوى في الميناء ومدة القصف (38–45 دقيقة).",
-        "ختام إنساني يذكّر بأن قِصر المدة لم يمنع خسائر بشرية ومعمارية فادحة."
+        "ساعة حائط قديمة بدقات متسارعة وعبارة «حرب… انتهت في أقل من ساعة!».",
+        "خريطة شرق أفريقيا وزنجبار وصور تاريخية للقصر ومحيطه.",
+        "عداد زمني بصري (38–45 دقيقة) يرافق سرد الأزمة السياسية والمواجهة.",
+        "توقف عقارب الساعة مع الخاتمة حول الأثر الاستعماري الباقي."
       ]
     },
     en: {
       title: "The War That Ended Before It Began!",
-      subtitle: "The Anglo-Zanzibar War",
-      era: "Sultanate of Zanzibar · August 27, 1896",
-      excerpt: "Less than a single hour: the shortest recorded war in modern history unfolded between the Royal Navy and Zanzibar's palace, exposing stark colonial asymmetry.",
-      context: "When Zanzibar's pro-British sultan died on August 25, 1896, Khalid bin Barghash assumed power without British consent required under an 1886 treaty. Britain issued an ultimatum expiring at 9:00 a.m. on August 27. As the deadline passed, Royal Navy warships anchored in the harbor bombarded the palace complex and the sultan's lone vessel, HHS Glasgow. Historical accounts record the bombardment lasting roughly 38 to 45 minutes—with minor variations in the exact minute the flag fell—destroying the palace and causing hundreds of Zanzibari casualties versus one injured British sailor.",
-      question: "Why is the Anglo-Zanzibar War far more than a trivia record—and what does it reveal about the height of European empire?",
-      opening: "A live-style clock graphic running from 09:00 to 09:38 a.m. layered over authentic 1896 archival photographs of Zanzibar's harbor and palace.",
-      treatment: "Animated tactical harbor map showing British naval positioning versus the palace, verified 1896 photography, and transparent attribution of the 38–45 minute timing range.",
-      ending: "Shifts the story from a quirky record to its sobering human and geopolitical reality: extreme imperial power asymmetry in late 19th-century East Africa.",
+      subtitle: "The Zanzibar War… The Shortest War in History",
+      era: "Zanzibar · 1896",
+      excerpt: "In 1896, a brief military confrontation between Zanzibar and Britain lasted roughly 38 to 45 minutes, becoming history's shortest recorded war.",
+      context: "Can a war between two powers begin and end in under an hour? In 1896, a succession dispute and British colonial influence in Zanzibar led to an extraordinary confrontation lasting roughly 38 to 45 minutes according to historical estimates.",
+      question: "How can a war start and finish before the world even registers that it began?",
+      opening: "An antique wall clock ticks rapidly under the headline 'A war… ended in under an hour!' cutting to the presenter before a map of East Africa and the Indian Ocean.",
+      treatment: "Maps late 19th-century Zanzibar with historical photos, palace diagrams, and a visual timer illustrating the 38–45 minute clash alongside its colonial aftermath.",
+      ending: "The clock hands freeze over a short timeline titled 'The Zanzibar War' as the presenter notes that a brief war does not mean brief consequences.",
       sequence: [
-        "Dramatic 09:00–09:38 clock overlay across authentic 1896 Zanzibar photographs.",
-        "Animated map of Zanzibar's strategic Indian Ocean position.",
-        "Documented visual comparison of forces and the 38–45 minute timeline.",
-        "Humanitarian closing emphasizing the heavy toll despite the war's brevity."
+        "Ticking antique clock and 'under an hour' headline.",
+        "East Africa and Zanzibar maps with historical palace imagery.",
+        "Visual timer (38–45 minutes) supporting the political and military narrative.",
+        "Stopped clock closing on the war's lasting colonial impact."
       ]
     }
   },
@@ -479,36 +478,36 @@ window.EPISODES_DATA = [
     region: "global",
     ar: {
       title: "فيضان ولكن.. بدون ماء!",
-      subtitle: "كارثة دبس السكر في بوسطن",
-      era: "بوسطن، الولايات المتحدة · 15 يناير 1919م",
-      excerpt: "موجة هائلة بارتفاع طابقين من دبس السكر اجتاحت حي نورث إند بسرعة تفوق 50 كيلومترًا في الساعة، فكانت مأساة هندسية غيّرت قوانين البناء إلى الأبد.",
-      context: "في ظهيرة يوم 15 يناير 1919م، انفجر خزان فولاذي ضخم يحتوي على أكثر من 2.3 مليون غالون (نحو 8.7 مليون لتر) من دبس السكر في حي نورث إند بمدينة بوسطن. اندفعت موجة لزجة كثيفة بارتفاع قارب 7.5 أمتار وبسرعة قُدرت بنحو 56 كم/ساعة، فدمرت مباني وأزاحت عربة قطار معلّق وأسفرت عن مقتل 21 شخصًا وإصابة نحو 150 آخرين. وكشفت التحقيقات القضائية التي استمرت سنوات أن الخزان بُني على عجل دون اختبارات هندسية كافية وكان يتسرب بانتظام قبل الكارثة، مما أدى إلى تشديد قوانين الترخيص الهندسي ومسؤولية الشركات الصناعية في الولايات المتحدة.",
-      question: "كيف تحولت مادة غذائية مألوفة إلى موجة قاتلة، وكيف أعادت هذه الكارثة الغريبة كتابة معايير السلامة الهندسية الحديثة؟",
-      opening: "صور أرشيفية حقيقية من صحف بوسطن في يناير 1919م تظهر شوارع مدمرة وفرق إنقاذ تغوص في مادة داكنة؛ يطرح المقدم السؤال: ما الذي دمر هذا الحي في يوم شتوي مشمس؟",
-      treatment: "صور فوتوغرافية أرشيفية من مكتبة بوسطن العامة، وموشن جرافيك فيزيائي يشرح سلوك السوائل اللزجة تحت الضغط وارتفاع الموجة وسرعتها، مع توثيق نتائج التحقيق القضائي.",
-      ending: "تختتم الحلقة والموسم الأول برسالة البرنامج الجوهرية: خلف أغرب وقائع التاريخ وأكثرها إدهاشًا تختبئ دائمًا دروس إنسانية وقانونية وهندسية شكّلت العالم الذي نعيش فيه اليوم.",
+      subtitle: "كارثة دبس السكر التي اجتاحت شوارع بوسطن",
+      era: "بوسطن · 1919م",
+      excerpt: "في يناير 1919، انهار خزان ضخم لدبس السكر في بوسطن لتندفع موجة هائلة عبر الشوارع في واحدة من أغرب الكوارث الصناعية في التاريخ الحديث.",
+      context: "هل يمكن أن تتحول مادة غذائية إلى كارثة مدمرة؟ في عام 1919، شهدت مدينة بوسطن الأمريكية حادثة غير مألوفة، عندما انهار خزان ضخم يحتوي على دبس السكر، لتندفع كميات هائلة منه إلى الشوارع، وتتحول إلى موجة اجتاحت المنطقة المحيطة بالخزان. عُرفت الواقعة باسم «فيضان دبس السكر العظيم»، وأصبحت واحدة من أغرب الكوارث الصناعية في التاريخ الحديث. تعود الحلقة إلى تفاصيل الحادثة، وأسباب انهيار الخزان، وكيف تحولت مادة تُستخدم في الصناعات الغذائية إلى مصدر خطر حقيقي على سكان المدينة، وما الذي كشفته الواقعة عن أهمية معايير السلامة والمسؤولية الصناعية.",
+      question: "كيف تحولت مادة غذائية حلوة إلى فيضان اجتاح شوارع مدينة أمريكية وخلّف كارثة حقيقية؟",
+      opening: "تبدأ الحلقة بلقطة قريبة لدبس السكر وهو ينساب ببطء من ملعقة مع موسيقى هادئة، ثم يتغير الإيقاع فجأة وتتحول الصورة إلى شارع قديم في بوسطن مع عبارة: «فيضان… لكن ليس من الماء!». يظهر المقدم أمام صورة تاريخية لبوسطن ثم يظهر عنوان: «كارثة دبس السكر – بوسطن 1919».",
+      treatment: "تقدم الحلقة بوسطن في بدايات القرن العشرين بصور تاريخية، ثم إعادة تصور بصري ورسوم ثلاثية الأبعاد توضيحية للخزان وموقعه وحجمه في يناير 1919. يتصاعد السرد من صوت اهتزاز معدني إلى انهيار الخزان واندفاع المادة الكثيفة اللزجة دون مبالغة، مع عرض صور أرشيفية ووثائق التحقيقات حول سلامة الخزان والمسؤولية الصناعية.",
+      ending: "تعود الصورة إلى الملعقة التي ظهر بها دبس السكر في بداية الحلقة، تنساب قطرة ببطء ثم تتوقف الصورة قبل سقوطها ويقول المقدم: «قد نرى في دبس السكر مادة غذائية عادية، وربما لا نتخيل أن تتحول يومًا إلى سبب في كارثة بهذا الحجم. لكن ما حدث في بوسطن يذكرنا بأن الخطر لا يرتبط دائمًا بما نتوقعه… وأحيانًا تأتي الكوارث من أكثر الأشياء التي تبدو مألوفة».",
       sequence: [
-        "صور أرشيفية حقيقية لدمار حي نورث إند في بوسطن (15 يناير 1919م).",
-        "موشن جرافيك هندسي لأبعاد الخزان الفولاذي وموجة الـ 8.7 مليون لتر.",
-        "عرض مقتطفات من التحقيق القضائي حول الإهمال الصناعي وغياب الفحص الهندسي.",
-        "ختام الموسم الأول يربط الكارثة بتأسيس قوانين الاعتماد الهندسي الحديثة."
+        "لقطة قريبة لدبس السكر على ملعقة ثم تحول درامي إلى شارع بوسطن 1919.",
+        "صور تاريخية لبوسطن ورسوم ثلاثية الأبعاد توضيحية للخزان وموقعه.",
+        "إعادة تصور منضبطة للانهيار ووثائق التحقيقات حول السلامة الصناعية.",
+        "العودة إلى الملعقة وقطرة دبس السكر مع الخاتمة التأملية."
       ]
     },
     en: {
       title: "A Flood… Without a Drop of Water!",
-      subtitle: "The Great Molasses Flood of Boston",
-      era: "Boston, United States · January 15, 1919",
-      excerpt: "A two-story wave of molasses surged through Boston's North End at roughly 35 mph—an engineering tragedy that reshaped modern building and safety laws.",
-      context: "On the afternoon of January 15, 1919, a massive steel storage tank holding over 2.3 million gallons (about 8.7 million liters) of molasses burst in Boston's North End. A dense, sticky wave roughly 25 feet (7.5 meters) high rushed through the streets at an estimated 35 mph (56 km/h), crushing buildings, buckling elevated railway tracks, killing 21 people, and injuring around 150. Years of court investigation revealed the tank had been hastily constructed without proper engineering oversight and leaked chronically—leading to stricter engineering licensing and corporate safety regulations across the United States.",
-      question: "How did a familiar kitchen sweetener become a deadly tidal wave—and how did this bizarre disaster rewrite modern engineering safety standards?",
-      opening: "Authentic January 1919 Boston newspaper photographs of shattered streets and rescuers wading through dark syrup; the presenter asks what devastated this neighborhood on a mild winter afternoon.",
-      treatment: "Boston Public Library archival photography paired with physics motion graphics explaining viscous fluid dynamics, wave height and velocity, and findings from the landmark legal inquiry.",
-      ending: "Closes both the episode and Season One with the series' core thesis: behind history's strangest events lie enduring human, legal, and engineering lessons that still shape our world.",
+      subtitle: "The Molasses Disaster That Swept Boston's Streets",
+      era: "Boston · 1919",
+      excerpt: "In January 1919, a massive molasses storage tank collapsed in Boston, sending a destructive wave through the streets in one of modern history's strangest industrial disasters.",
+      context: "Can an everyday food ingredient become a deadly disaster? In January 1919, a massive molasses tank ruptured in Boston, unleashing 'The Great Molasses Flood.' The episode examines the collapse, its impact on residents, and the landmark questions it raised about industrial safety and accountability.",
+      question: "How did a sweet food ingredient become a destructive flood across an American city?",
+      opening: "A calm close-up of molasses pouring slowly off a spoon abruptly shifts to an archival Boston street under the line 'A flood… but not of water!' introducing 'The Molasses Disaster – Boston 1919.'",
+      treatment: "Combines early 20th-century Boston photos with 3D explanatory visuals of the tank's scale and rupture, archival records, and investigation findings—avoiding sensationalism.",
+      ending: "Returns to the opening spoon as a single drop freezes mid-fall, reminding viewers that danger can emerge from the most familiar things.",
       sequence: [
-        "Authentic January 15, 1919 archival photographs of Boston's North End.",
-        "Engineering motion graphics illustrating the ruptured tank and 2.3M-gallon surge.",
-        "Court inquiry excerpts exposing industrial negligence and lack of structural testing.",
-        "Season One finale connecting the tragedy to modern engineering certification laws."
+        "Spoon close-up shifting sharply to historic Boston 1919.",
+        "Archival city photos and 3D explanatory graphics of the tank.",
+        "Measured visual reconstruction of the collapse and safety inquiry records.",
+        "Closing freeze-frame on the molasses drop."
       ]
     }
   }
